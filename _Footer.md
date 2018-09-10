@@ -60,6 +60,11 @@ _How can social media and technology play a larger role in raising awareness of 
 
 # Interviews:
 
+I took the time to look further into the Bowling green area, which is a huge food desert and my alma mater. I did this in order to gain information about the needs of the community, how it could differ from region to region. While also finding new connections:
+
+![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-09-09%20at%207.43.36%20PM.png) 
+
+
 ## Holly White:
 4th Grade Teacher at Richardsville Elementary: Bowling Green, Kentucky
 
@@ -204,8 +209,7 @@ _Coming Soon._
 
 ### SUMMARY:
 
-
-![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-09-09%20at%207.43.36%20PM.png)
+![](https://github.com/LMM320/Designing-Innovation/blob/master/project-prep-worksheet.jpg)
 
 # We conducted a bit of research and utilized these sites:
 
@@ -233,4 +237,3 @@ Right now we are leaning towards the angle of how to bring help into the communi
 
 Specifically within this focus are two great sources- Jeremy Ford and Michelle Bernstein, who run local restaurants and are world-class chefs. They both were representatives for social media campaigns that brought tons of fresh food into local Miami food deserts. It will be interesting to get their prospective as chefs and also as community reps.
 
-![](https://github.com/LMM320/Designing-Innovation/blob/master/project-prep-worksheet.jpg)
