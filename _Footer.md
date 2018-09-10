@@ -61,9 +61,7 @@ _How can social media and technology play a larger role in raising awareness of 
 # Interviews:
 
 **Holly White:**
-4th Grade Teacher
-Richardsville Elementary
-Bowling Green, Kentucky
+4th Grade Teacher at Richardsville Elementary: Bowling Green, Kentucky
 
 **What is a food desert?**
 
@@ -109,8 +107,7 @@ _It affects every aspect of their education. If those basic needs aren’t met, 
 _Our Family Resource Coordinator is available for parents to contact and every day and works with many families to make sure the needs of our students are met with food, clothing, supplies, etc._ _
 
 **Lauren Hayden:**
-Volunteer at Boys & Girls Club
-Bowling Green, Kentucky
+Volunteer at Boys & Girls Club: Bowling Green, Kentucky
 
 _Description._
 
