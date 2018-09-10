@@ -58,6 +58,18 @@ _How can social media and technology play a larger role in raising awareness of 
 
 **For an urban gardener** _Why do you participate in an urban garden? How has your experience changed (or not changed) your ideas about food? What would you like people to know about urban gardens? What benefits do you believe you have received from growing your own food?_
 
+# Interviews:
+
+**Holly White:**
+_Description._
+
+**Lauren Hayden:**
+_Description._
+
+**Casey:**
+_Description._
+
+
 # We conducted a bit of research and utilized these sites:
 
 https://www.miamiherald.com/living/food-drink/article99235392.html Using social media to raise awareness of food deserts.
