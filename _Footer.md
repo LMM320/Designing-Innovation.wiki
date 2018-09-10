@@ -13,7 +13,7 @@ At the beginning of our exploration, I was unaware of food deserts and the lack 
 * Parents
 * Students 
 * Chefs
-And many more!
+and Many More!
 
 # We began with a few basic questions:
 
@@ -106,15 +106,44 @@ _It affects every aspect of their education. If those basic needs aren’t met, 
 
 _Our Family Resource Coordinator is available for parents to contact and every day and works with many families to make sure the needs of our students are met with food, clothing, supplies, etc._ _
 
+SUMMARY:
+
+
 **Lauren Hayden:**
 Volunteer at Boys & Girls Club: Bowling Green, Kentucky
 
-_Description._
+**What is your definition of a food desert? **
+_A food desert has to do with a lack of access to healthy._
 
-**Casey:**
-_Description._
+**How do you think food access impacts health? **
+_Often times you see children that are more food defensive, willing to eat whatever is given to them. A lot of times you’ll see a rise in obesity and a lack of education about healthier foods just due to that lack of access._ 
+
+**What do you think is missing to help address food deserts?**
+_What I see missing from the Boys & Girls club is a lack of information not only to our members but information extended to the community about the need for healthier foods. The Boys & Girls club has very little funding as mostly runs on donations, most people donate junk foods. So basically we send kids home with stuff like canned soup and ramen noodles and pre packaged snacks like chips and cookies. _
+
+**Does your volunteer work help to address the food desert issue? And if so, how?**
+_I can only do so much as a worker, myself. We definitely try to fulfill the needs of our students, the main thing is focusing on that they even have food. It’s hard to communicate to people to bring in fruits and vegetables when those aren’t foods that last very long, people usually donate cheap and long lasting foods. _
+
+**What is the biggest change that you would like to see within your community, in order to help eliminate food deserts?**
+_I would like to see more education of healthy foods, it would be incredible to start a garden but it definitely would take a lot of time and resources. We aren’t sure if it’s feasible but if someone were to volunteer their time and resources, I don't think anyone here would say no!_
+
+**How can social media and technology play a larger role in raising awareness of food deserts?**
+_Everyone is connected on social media, many students and parents have access to it. Many of those who donate are people who have access to social media and I think it would help out a lot in raising awareness!_
+
+
+SUMMARY:
+_Our interview was cut short, but she expressed that many of the students are very food defensive and would always want to take food home with them. Lauren expressed how students would not always be provided with the best food options. The boys and girls club only runs on donations and people don't always provide the healthiest food options, "So basically we send kids home with stuff like canned soup and ramen noodles and pre packaged snacks like chips and cookies." many of the students don't have accessible healthy foods within the area._
+
+**Casey Steele-Campbell:**
+Family Resource Center Coordinator at Richardsville Elementary: Bowling Green, Kentucky
+_Coming Soon._
 
 **Debbie Harwood:**
+CHFS & local volunteer: Bowling Green, Kentucky
+_Coming Soon._
+
+**Melissa Miller:**
+JCPS Teacher: Louisville, Kentucky
 _Description._
 
 
