@@ -184,9 +184,10 @@ _Social media, local organizations do an excellent job in getting information ou
 
 ### SUMMARY:
 
+_Coming Soon._
 
 ## Melissa Miller:
-JCPS Teacher: Louisville, Kentucky
+Parent & JCPS Teacher: Louisville, Kentucky
 
 **How can social media and technology play a larger role in raising awareness of food deserts?**
 _By bringing greater attention to food deserts, we can bring greater awareness. Such attention allows communities to start vegetable gardens, small farmers and vendors to establish farmers’ markets, and business leaders to attract bigger merchants._
@@ -202,6 +203,8 @@ _Our school doesn’t participate in any specific programs here, but many of the
 
 ### SUMMARY:
 
+_Coming Soon._
+
 ## Casey Steele-Campbell:
 Family Resource Center Coordinator at Richardsville Elementary: Bowling Green, Kentucky
 
@@ -209,6 +212,7 @@ _Coming Soon._
 
 ### SUMMARY:
 
+_Coming Soon._
 
 # We conducted a bit of research and utilized these sites:
 
@@ -240,6 +244,4 @@ We filled out our project prep worksheet!
 **As a group we came together to determine:**
 
 Right now we are leaning towards the angle of how to bring help into the community and raising awareness to the general public. We were very inspired by the social media campaign and are continuing to research how technology and social media can continue to impact these communities. We hope to launch a project with this tech/social media focus.
-
-Specifically within this focus are two great sources- Jeremy Ford and Michelle Bernstein, who run local restaurants and are world-class chefs. They both were representatives for social media campaigns that brought tons of fresh food into local Miami food deserts. It will be interesting to get their prospective as chefs and also as community reps.
 
