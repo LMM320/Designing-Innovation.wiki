@@ -152,38 +152,41 @@ _social media can be used to promote healthy lifestyles, and to educate those wh
 
 
 
+## Debbie Harwood:
+CHFS & local volunteer: Bowling Green, Kentucky
+
+**What is a food desert?**
+_Lack of availability to access nutritious foods._
+
+**How do you think food access impacts health?**
+_Adequate food, easy accessibility of nutritious foods at low cost or free is vital to good health and well being_
+
+**What do you think is missing to help address food deserts?**
+_Inability to obtain fresh fruits/ vegetables and or frozen or can due to income, transportation, lack of education, disabilities or other barriers_
+_More free foods in rural areas, target groups with limited income, transportation and or disabilities._
+_Food available in local neighborhoods – door to door or at local public facilities – schools, fire departments etc_
+
+**Are there organizations successful in addressing food deserts in your area?**
+_During my career with CHFS we taught nutrition based education classes._
+_Collaborated with other non profits, professionals to address and develop programs to offer food (pantries) and education on resources and preparation._
+_There is several organizations currently involved in providing food to those in need._
+
+**What is the biggest change that you would like to see within your community, in order to help eliminate lack of accessible healthy food?**
+_Transportation, disabilities and lack of information remain barriers._
+_More funding for delivered meals and transportation is needed._
+
+**How can social media and technology play a larger role in raising awareness of food deserts?**
+_Social media, local organizations do an excellent job in getting information out._
+
+
+### SUMMARY:
+
+
 
 ## Casey Steele-Campbell:
 Family Resource Center Coordinator at Richardsville Elementary: Bowling Green, Kentucky
 
 _Coming Soon._
-
-### SUMMARY:
-
-## Debbie Harwood:
-CHFS & local volunteer: Bowling Green, Kentucky
-
-_Lack of availability to access nutritious foods._
-
-_Adequate food, easy accessibility of nutritious foods at low cost or free is vital to good health and well being_
-
-_Inability to obtain fresh fruits/ vegetables and or frozen or can due to income, transportation, lack of education, disabilities or other barriers_
-
-_More free foods in rural areas, target groups with limited income, transportation and or disabilities._
-
-_Food available in local neighborhoods – door to door or at local public facilities – schools, fire departments etc_
-
-_During my career with CHFS we taught nutrition based education classes._
-
-_Collaborated with other non profits, professionals to address and develop programs to offer food (pantries) and education on resources and preparation._
-
-_There is several organizations currently involved in providing food to those in need._
-
-_Transportation, disabilities and lack of information remain barriers._
-
-_Social media, local organizations do an excellent job in getting information out._
-
-_More funding for delivered meals and transportation is needed._
 
 ### SUMMARY:
 
