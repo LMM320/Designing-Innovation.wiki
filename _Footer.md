@@ -60,7 +60,7 @@ _How can social media and technology play a larger role in raising awareness of 
 
 # Interviews:
 
-**Holly White:**
+## Holly White:
 4th Grade Teacher at Richardsville Elementary: Bowling Green, Kentucky
 
 **What is a food desert?**
@@ -106,16 +106,16 @@ _It affects every aspect of their education. If those basic needs aren’t met, 
 
 _Our Family Resource Coordinator is available for parents to contact and every day and works with many families to make sure the needs of our students are met with food, clothing, supplies, etc._ _
 
-SUMMARY:
+### SUMMARY:
 
 
-**Lauren Hayden:**
+## Lauren Hayden:
 Volunteer at Boys & Girls Club: Bowling Green, Kentucky
 
-**What is your definition of a food desert? **
+**What is your definition of a food desert?**
 _A food desert has to do with a lack of access to healthy._
 
-**How do you think food access impacts health? **
+**How do you think food access impacts health?**
 _Often times you see children that are more food defensive, willing to eat whatever is given to them. A lot of times you’ll see a rise in obesity and a lack of education about healthier foods just due to that lack of access._ 
 
 **What do you think is missing to help address food deserts?**
@@ -131,18 +131,18 @@ _I would like to see more education of healthy foods, it would be incredible to 
 _Everyone is connected on social media, many students and parents have access to it. Many of those who donate are people who have access to social media and I think it would help out a lot in raising awareness!_
 
 
-SUMMARY:
+### SUMMARY:
 _Our interview was cut short, but she expressed that many of the students are very food defensive and would always want to take food home with them. Lauren expressed how students would not always be provided with the best food options. The boys and girls club only runs on donations and people don't always provide the healthiest food options, "So basically we send kids home with stuff like canned soup and ramen noodles and pre packaged snacks like chips and cookies." many of the students don't have accessible healthy foods within the area._
 
-**Casey Steele-Campbell:**
+## Casey Steele-Campbell:
 Family Resource Center Coordinator at Richardsville Elementary: Bowling Green, Kentucky
 _Coming Soon._
 
-**Debbie Harwood:**
+## Debbie Harwood:
 CHFS & local volunteer: Bowling Green, Kentucky
 _Coming Soon._
 
-**Melissa Miller:**
+## Melissa Miller:
 JCPS Teacher: Louisville, Kentucky
 _Description._
 
