@@ -1,4 +1,4 @@
-**Project 1 : FAB FOOD FOUR**
+**Project 1 : Whole Health, Whole Communities**
 
 # Our Beginning:
 
