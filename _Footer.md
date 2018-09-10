@@ -136,6 +136,33 @@ _Everyone is connected on social media, many students and parents have access to
 ### SUMMARY:
 _Our interview was cut short, but she expressed that many of the students are very food defensive and would always want to take food home with them. Lauren expressed how students would not always be provided with the best food options. The boys and girls club only runs on donations and people don't always provide the healthiest food options, "So basically we send kids home with stuff like canned soup and ramen noodles and pre packaged snacks like chips and cookies." many of the students don't have accessible healthy foods within the area._
 
+## Katie Miller:
+Louisville, Kentucky
+
+**What is a food desert?**
+_Lack of accessible healthy and nutritious foods._
+
+**How do you think food access impacts health?**
+_Food access greatly impacts health. The lack of nutritious food in impoverished areas leads to obesity and preventable diseases, including type two diabetes. _
+
+**What do you think is missing to help address food deserts?**
+_Supermarkets, bodegas, and farmers markets need to be integrated into food deserts. Educating residents of these areas would also be beneficial, teaching people to shop for and prepare healthy meals on a budget. _
+
+**Are there organizations successful in addressing food deserts in your area?**
+_Dare to care is working to provide nonperishable food items in the inner city. The table is a restaurant that is run completely by volunteers to prepare healthy meals on a pay what you can afford basis. A new store called oasis has recently opened, providing fresh fruits and veggies at greatly reduced prices from local farmers._ 
+ 
+
+**What is the biggest change that you would like to see within your community, in order to help eliminate lack of accessible healthy food?**
+_I would love to see a bigger effort made in inner city schools to provide food education, in addition to healthy food for meal programs. I would also love to see farmers markets bodegas begin to inhabit impoverished areas._
+
+**How can social media and technology play a larger role in raising awareness of food deserts?**
+_social media can be used to promote healthy lifestyles, and to educate those who aren’t familiar with food deserts and the struggle to access healthy foods in these areas. Advertising campaigns for healthy programs can reach a wider audience, and can promote a call to action for these efforts._
+
+### SUMMARY:
+
+
+
+
 ## Casey Steele-Campbell:
 Family Resource Center Coordinator at Richardsville Elementary: Bowling Green, Kentucky
 
@@ -143,11 +170,6 @@ _Coming Soon._
 
 ## Debbie Harwood:
 CHFS & local volunteer: Bowling Green, Kentucky
-
-_Coming Soon._
-
-## Melissa Miller:
-JCPS Teacher: Louisville, Kentucky
 
 _Coming Soon._
 
