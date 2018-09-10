@@ -107,6 +107,8 @@ _It affects every aspect of their education. If those basic needs aren’t met, 
 _Our Family Resource Coordinator is available for parents to contact and every day and works with many families to make sure the needs of our students are met with food, clothing, supplies, etc._ _
 
 ### SUMMARY:
+_Holly is a very knowledgable teacher who understands her kids needs inside and outside of the classroom. Holly describes the current food desert issue as one that may not gain as much awareness but vital to education. She would like to see an educational program specifically with students and parents. One of the most powerful statements that was made, was that "It affects every aspect of their education. If those basic needs aren’t met, they cannot learn anything. My students often share food at lunch. We have an extras table so that students who do not want certain things can lay them on the table for another student to come grab at no extra cost. It affects the health of my students when they are not able to get nutritious foods which in turn affects attendance."._
+
 
 
 ## Lauren Hayden:
@@ -136,15 +138,18 @@ _Our interview was cut short, but she expressed that many of the students are ve
 
 ## Casey Steele-Campbell:
 Family Resource Center Coordinator at Richardsville Elementary: Bowling Green, Kentucky
+
 _Coming Soon._
 
 ## Debbie Harwood:
 CHFS & local volunteer: Bowling Green, Kentucky
+
 _Coming Soon._
 
 ## Melissa Miller:
 JCPS Teacher: Louisville, Kentucky
-_Description._
+
+_Coming Soon._
 
 
 # We conducted a bit of research and utilized these sites:
