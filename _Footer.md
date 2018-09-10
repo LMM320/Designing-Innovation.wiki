@@ -52,11 +52,11 @@ _How can social media and technology play a larger role in raising awareness of 
 
 **For Health in the Hood:** _What makes your program unique from other food desert outreach efforts? How has your program affected the food desert population? Did raising awareness about food deserts lead to other benefits as well? How were the head gardeners selected?_
 
-For Urban Oasis Project Describe your immediate and long-term plans for Urban Oasis. What motivated you to start Urban Oasis? What challenges do you believe face food desert communities in the near future? What makes the Urban Oasis Project different from other food desert organizations? Tell me about some of your most successful campaigns. Why? And who were your partners? What barriers do people face to access healthy foods? (transportation is a big hurdle)
+**For Urban Oasis Project** _Describe your immediate and long-term plans for Urban Oasis. What motivated you to start Urban Oasis? What challenges do you believe face food desert communities in the near future? What makes the Urban Oasis Project different from other food desert organizations? Tell me about some of your most successful campaigns. Why? And who were your partners? What barriers do people face to access healthy foods? (transportation is a big hurdle)_
 
-For Local Farmer What are the benefits of participating in a solution for food deserts? What do you think are the challenges in addressing food deserts? What challenges do you (or farmers in general) face in growing and feeding your community? What cultural barriers do you think may contribute to people not buying from local farms? (Diversity of the communities, different ethnicities, etc.)
+**For Local Farmer** _What are the benefits of participating in a solution for food deserts? What do you think are the challenges in addressing food deserts? What challenges do you (or farmers in general) face in growing and feeding your community? What cultural barriers do you think may contribute to people not buying from local farms? (Diversity of the communities, different ethnicities, etc.)_
 
-For an urban gardener Why do you participate in an urban garden? How has your experience changed (or not changed) your ideas about food? What would you like people to know about urban gardens? What benefits do you believe you have received from growing your own food?
+**For an urban gardener** _Why do you participate in an urban garden? How has your experience changed (or not changed) your ideas about food? What would you like people to know about urban gardens? What benefits do you believe you have received from growing your own food?_
 
 # We conducted a bit of research and utilized these sites:
 
