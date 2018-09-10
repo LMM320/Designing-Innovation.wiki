@@ -2,6 +2,8 @@ We first explored who was part of a food desert. This included the immediately a
 
 brainstorming ideas.
 
+file:///Users/lauramiller/Desktop/fooddeserts%20(1).JPG
+
 From there we researched potential stakeholders and came up with the following: Doctor, Registered Dietitian, School Admin, Parents, Kids, Chefs, Health in the Hood, Urban Oasis, Farmers, Holistic Health practitioner, and an Urban Gardener. We have so far established these standard question topics for each interview:
 
 What is a food desert?
