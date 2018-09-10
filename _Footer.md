@@ -158,10 +158,34 @@ Family Resource Center Coordinator at Richardsville Elementary: Bowling Green, K
 
 _Coming Soon._
 
+### SUMMARY:
+
 ## Debbie Harwood:
 CHFS & local volunteer: Bowling Green, Kentucky
 
-_Coming Soon._
+_Lack of availability to access nutritious foods._
+
+_Adequate food, easy accessibility of nutritious foods at low cost or free is vital to good health and well being_
+
+_Inability to obtain fresh fruits/ vegetables and or frozen or can due to income, transportation, lack of education, disabilities or other barriers_
+
+_More free foods in rural areas, target groups with limited income, transportation and or disabilities._
+
+_Food available in local neighborhoods – door to door or at local public facilities – schools, fire departments etc_
+
+_During my career with CHFS we taught nutrition based education classes._
+
+_Collaborated with other non profits, professionals to address and develop programs to offer food (pantries) and education on resources and preparation._
+
+_There is several organizations currently involved in providing food to those in need._
+
+_Transportation, disabilities and lack of information remain barriers._
+
+_Social media, local organizations do an excellent job in getting information out._
+
+_More funding for delivered meals and transportation is needed._
+
+### SUMMARY:
 
 
 # We conducted a bit of research and utilized these sites:
