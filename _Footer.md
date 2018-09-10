@@ -133,10 +133,10 @@ Louisville, Kentucky
 _Lack of accessible healthy and nutritious foods._
 
 **How do you think food access impacts health?**
-_Food access greatly impacts health. The lack of nutritious food in impoverished areas leads to obesity and preventable diseases, including type two diabetes. _
+_Food access greatly impacts health. The lack of nutritious food in impoverished areas leads to obesity and preventable diseases, including type two diabetes._
 
 **What do you think is missing to help address food deserts?**
-_Supermarkets, bodegas, and farmers markets need to be integrated into food deserts. Educating residents of these areas would also be beneficial, teaching people to shop for and prepare healthy meals on a budget. _
+_Supermarkets, bodegas, and farmers markets need to be integrated into food deserts. Educating residents of these areas would also be beneficial, teaching people to shop for and prepare healthy meals on a budget._
 
 **Are there organizations successful in addressing food deserts in your area?**
 _Dare to care is working to provide nonperishable food items in the inner city. The table is a restaurant that is run completely by volunteers to prepare healthy meals on a pay what you can afford basis. A new store called oasis has recently opened, providing fresh fruits and veggies at greatly reduced prices from local farmers._ 
