@@ -97,7 +97,7 @@ _It affects every aspect of their education. If those basic needs aren’t met, 
 _Our Family Resource Coordinator is available for parents to contact and every day and works with many families to make sure the needs of our students are met with food, clothing, supplies, etc._
 
 ### SUMMARY:
-_Holly is a very knowledgable teacher who understands her kids needs inside and outside of the classroom. Holly describes the current food desert issue as one that may not gain as much awareness but vital to education. She would like to see an educational program specifically with students and parents. One of the most powerful statements that was made, was that "It affects every aspect of their education. If those basic needs aren’t met, they cannot learn anything. My students often share food at lunch. We have an extras table so that students who do not want certain things can lay them on the table for another student to come grab at no extra cost. It affects the health of my students when they are not able to get nutritious foods which in turn affects attendance."._
+_Holly is a very knowledgeable teacher who understands her kids needs inside and outside of the classroom. Holly describes the current food desert issue as one that may not gain as much awareness but vital to education. She would like to see an educational program specifically with students and parents. One of the most powerful statements that was made, was that "It affects every aspect of their education. If those basic needs aren’t met, they cannot learn anything. My students often share food at lunch. We have an extras table so that students who do not want certain things can lay them on the table for another student to come grab at no extra cost. It affects the health of my students when they are not able to get nutritious foods which in turn affects attendance."._
 
 
 
@@ -141,7 +141,6 @@ _Supermarkets, bodegas, and farmers markets need to be integrated into food dese
 **Are there organizations successful in addressing food deserts in your area?**
 _Dare to care is working to provide nonperishable food items in the inner city. The table is a restaurant that is run completely by volunteers to prepare healthy meals on a pay what you can afford basis. A new store called oasis has recently opened, providing fresh fruits and veggies at greatly reduced prices from local farmers._ 
  
-
 **What is the biggest change that you would like to see within your community, in order to help eliminate lack of accessible healthy food?**
 _I would love to see a bigger effort made in inner city schools to provide food education, in addition to healthy food for meal programs. I would also love to see farmers markets bodegas begin to inhabit impoverished areas._
 
@@ -149,8 +148,7 @@ _I would love to see a bigger effort made in inner city schools to provide food 
 _social media can be used to promote healthy lifestyles, and to educate those who aren’t familiar with food deserts and the struggle to access healthy foods in these areas. Advertising campaigns for healthy programs can reach a wider audience, and can promote a call to action for these efforts._
 
 ### SUMMARY:
-
-
+Katie talked about in her interview with me about how she would love to see a bigger effort made in inner city schools to provide food education, in addition to healthy food for meal programs. I would also love to see farmers markets bodegas begin to inhabit impoverished areas. I also was able to learn about these two new stores, "The table is a restaurant that is run completely by volunteers to prepare healthy meals on a pay what you can afford basis. A new store called oasis has recently opened, providing fresh fruits and veggies at greatly reduced prices from local farmers." We also discussed how she believes "Advertising campaigns for healthy programs can reach a wider audience, and can promote a call to action for these efforts."
 
 ## Debbie Harwood:
 CHFS & local volunteer: Bowling Green, Kentucky
