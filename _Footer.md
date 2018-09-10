@@ -4,7 +4,7 @@
 
 At the beginning of our exploration, I was unaware of food deserts and the lack of accessible healthy food that many people struggle for. Our group began by first, educating me and then brainstorming who our potential stakeholders might be; who was part of a food desert. This research and brainstorming led us to immediately identify the affected areas _(including my alma mater)_, as well as the outreach programs, educational systems, and many others on the outside trying to bring awareness to the existence of food deserts.
 
-![](https://github.com/LMM320/Designing-Innovation/blob/master/project-prep-worksheet.jpg)
+![](https://github.com/LMM320/Designing-Innovation/blob/master/fooddeserts.JPG)
 
 # From there we researched potential stakeholders and came up with the following: 
 * Doctors
@@ -205,6 +205,8 @@ _Coming Soon._
 ### SUMMARY:
 
 
+![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-09-09%20at%207.43.36%20PM.png)
+
 # We conducted a bit of research and utilized these sites:
 
 https://www.miamiherald.com/living/food-drink/article99235392.html Using social media to raise awareness of food deserts.
@@ -230,3 +232,5 @@ http://ufi.us.org/programs/gardens-for-schools/
 Right now we are leaning towards the angle of how to bring help into the community and raising awareness to the general public. We were very inspired by the social media campaign and are continuing to research how technology and social media can continue to impact these communities. We hope to launch a project with this tech/social media focus.
 
 Specifically within this focus are two great sources- Jeremy Ford and Michelle Bernstein, who run local restaurants and are world-class chefs. They both were representatives for social media campaigns that brought tons of fresh food into local Miami food deserts. It will be interesting to get their prospective as chefs and also as community reps.
+
+![](https://github.com/LMM320/Designing-Innovation/blob/master/project-prep-worksheet.jpg)
