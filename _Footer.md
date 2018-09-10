@@ -1,27 +1,34 @@
 At the beginning of our exploration, I was unaware of food deserts and the lack of accessible healthy food that many people struggle for. Our group began by first, educating me and then brainstorming who our potential stakeholders might be; who was part of a food desert. This research and brainstorming led us to immediately identify the affected areas, as well as the outreach programs, educational systems, and many others on the outside trying to bring awareness to the existence of food deserts.
 
-brainstorming ideas:
 
-<img> file:///Users/lauramiller/Desktop/fooddeserts%20(1).JPG </img>
 
-From there we researched potential stakeholders and came up with the following: Doctor, Registered Dietitian, School Admin, Parents, Kids, Chefs, Health in the Hood, Urban Oasis, Farmers, Holistic Health practitioner, and an Urban Gardener. We have so far established these standard question topics for each interview:
+# From there we researched potential stakeholders and came up with the following: 
+* Doctors
+* Dietitians
+* School Administrators
+* Parents
+* Students 
+* Chefs
+And many more!
 
-What is a food desert?
+# We began with a few basic questions:
 
-How do you think food access impacts one’s health?
+_What is a food desert?_
 
-What do you think is missing to help address food deserts (e.g. already have mobile food trucks, food stands, etc.)
+_How do you think food access impacts one’s health?_
 
-How does your job or your volunteer work help to address the food desert issue?
+_What do you think is missing to help address food deserts (e.g. already have mobile food trucks, food stands, etc.)_
 
-Who or what organizations are successful in addressing food deserts? How are they accomplishing it?
+_How does your job or your volunteer work help to address the food desert issue?_
 
-What is the biggest change that you would like to see within your community, in order to help eliminate food deserts?
-What kind of cultural barriers exist to addressing food deserts?
+_Who or what organizations are successful in addressing food deserts? How are they accomplishing it?_
 
-How can social media and technology play a larger role in raising awareness of food deserts?
+_What is the biggest change that you would like to see within your community, in order to help eliminate food deserts?_
+_What kind of cultural barriers exist to addressing food deserts?_
 
-For individual interviews we have come up with the following questions that are catered to the specific individual:
+_How can social media and technology play a larger role in raising awareness of food deserts?_
+
+# For individual interviews we have come up with the following questions that are catered to the specific individual:
 
 For Pediatrician: Do you have patients who live in food deserts? What common diseases do they have? Are these diseases directly related to unhealthy diet? Does other family member suffer from the same diseases as children? Who are the main source of health education (parents, school, friends) ? How would you help your patients to engage in health education?
 
