@@ -237,7 +237,7 @@ We filled out our project prep worksheet!
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-09-10%20at%205.13.53%20PM.png)
 
 # To summarize our findings and next steps:
-## As a group we came together to determine:
+**As a group we came together to determine:**
 
 Right now we are leaning towards the angle of how to bring help into the community and raising awareness to the general public. We were very inspired by the social media campaign and are continuing to research how technology and social media can continue to impact these communities. We hope to launch a project with this tech/social media focus.
 
