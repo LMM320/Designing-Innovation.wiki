@@ -65,38 +65,47 @@ _How can social media and technology play a larger role in raising awareness of 
 Richardsville Elementary
 Bowling Green, Kentucky
 
-What is a food desert?
+**What is a food desert?**
+
 _A food desert is an area where people have trouble accessing healthy foods._
 
-How do you think food access impacts health?
+**How do you think food access impacts health?**
+
 _I think it impacts health because what you put in your body is where you get your energy. It could cause major issues for a person if they are not able to get healthy foods. Eating healthy gives your body more energy compared to eating pre-packaged, processed food._
 
 
-What do you think is missing to help address food deserts?
+**What do you think is missing to help address food deserts?**
+
 _I think an awareness in the community would help. There are places where people can access those healthy foods but they may not be aware of where to go. I think food education would be helpful as well. Children/young adults in schools should be taught the benefits of eating healthy._
 
-Does your job/volunteer work help to address the food desert issue? And if so, how?
+**Does your job/volunteer work help to address the food desert issue? And if so, how?**
+
 _We try to address the food desert but not in the healthiest way, in my opinion. We have a program, backpacks for education, that provides students with non-perishable food items to have over the weekends and long holiday breaks when necessary. We are at least providing children with food when there is none. However, I would like to be able to find better options to give them._
 
-Are there organizations successful in addressing food deserts in your area? How are they accomplishing it?
+**Are there organizations successful in addressing food deserts in your area? How are they accomplishing it?**
+
 _I honestly don’t know of any other organizations addressing the food desert situation. We have a Family Resource Coordinator at our school and she is where I learn about the program our school offers._
 
 
-What is the biggest change that you would like to see within your community, in order to help eliminate food deserts?
+**What is the biggest change that you would like to see within your community, in order to help eliminate food deserts?**
+
 _I would like to see some sort of educational program specifically with students and parents. It could overflow to the community as a whole but my students are my biggest concerns. I would like them to be knowledgeable about their options and know where to find healthy foods._
 
-How can social media and technology play a larger role in raising awareness of food deserts?
+**How can social media and technology play a larger role in raising awareness of food deserts?**
+
 _In this day and age, almost all of my students have access to some form of social media (their own or their parents). I think there could be some sort of free app created to show where healthy food is and give you a price range at that location._
 
 
-How many students would you say are affected by food deserts within the program you volunteer for?
+**How many students would you say are affected by food deserts within the program you volunteer for?**
+
 _Since we are a Title one school, I know many of our students are from low income homes that may just have enough to get by. We have about 75% of our students that receive free/reduced lunch and breakfast at our school._
 
-How does being located within a food desert affect students?
-Does it affect their learning/focus or health/attendance or defensive behavior towards food?
+**How does being located within a food desert affect students?**
+
 _It affects every aspect of their education. If those basic needs aren’t met, they cannot learn anything. My students often share food at lunch. We have an extras table so that students who do not want certain things can lay them on the table for another student to come grab at no extra cost. It affects the health of my students when they are not able to get nutritious foods which in turn affects attendance._
 
-What is the program’s outreach for those families that are affected by lack of access to healthy food? If any?
+**What is the program’s outreach for those families that are affected by lack of access to healthy food? If any?**
+
 _Our Family Resource Coordinator is available for parents to contact and every day and works with many families to make sure the needs of our students are met with food, clothing, supplies, etc._ _
 
 **Lauren Hayden:**
