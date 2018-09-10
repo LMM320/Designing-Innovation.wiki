@@ -209,7 +209,6 @@ _Coming Soon._
 
 ### SUMMARY:
 
-![](https://github.com/LMM320/Designing-Innovation/blob/master/project-prep-worksheet.jpg)
 
 # We conducted a bit of research and utilized these sites:
 
@@ -230,6 +229,9 @@ https://www.npr.org/sections/thesalt/2013/03/13/174112591/how-to-find-a-food-des
 https://www.ers.usda.gov/data-products/food-access-research-atlas/go-to-the-atlas/
 
 http://ufi.us.org/programs/gardens-for-schools/
+
+# After the interviews were conducted: 
+![](https://github.com/LMM320/Designing-Innovation/blob/master/project-prep-worksheet.jpg)
 
 # To summarize our findings and next steps:
 
