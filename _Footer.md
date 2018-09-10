@@ -162,9 +162,9 @@ _Lack of availability to access nutritious foods._
 _Adequate food, easy accessibility of nutritious foods at low cost or free is vital to good health and well being_
 
 **What do you think is missing to help address food deserts?**
-_Inability to obtain fresh fruits/ vegetables and or frozen or can due to income, transportation, lack of education, disabilities or other barriers_
+_Inability to obtain fresh fruits/ vegetables and or frozen or can due to income, transportation, lack of education, disabilities or other barriers._
 _More free foods in rural areas, target groups with limited income, transportation and or disabilities._
-_Food available in local neighborhoods – door to door or at local public facilities – schools, fire departments etc_
+_Food available in local neighborhoods – door to door or at local public facilities – schools, fire departments etc._
 
 **Are there organizations successful in addressing food deserts in your area?**
 _During my career with CHFS we taught nutrition based education classes._
@@ -182,6 +182,22 @@ _Social media, local organizations do an excellent job in getting information ou
 ### SUMMARY:
 
 
+## Melissa Miller:
+JCPS Teacher: Louisville, Kentucky
+
+**How can social media and technology play a larger role in raising awareness of food deserts?**
+_By bringing greater attention to food deserts, we can bring greater awareness. Such attention allows communities to start vegetable gardens, small farmers and vendors to establish farmers’ markets, and business leaders to attract bigger merchants._
+
+**How many students would you say are affected by food deserts within your school/classroom?**
+_More than 38% of our student population is considered at-risk through the Fee Waiver program, and a good portion live in the West End, which has been identified as a food desert for quite some time._
+
+**How does being located within a food desert affect students? Does it affect their learning/focus or health/attendance within the classroom setting?**
+_All students may get breakfast in the morning. In fact, many schools in our district provide breakfast and lunch to all students so that disparities are not apparent._
+
+**What is the school’s outreach for those families that are affected by lack of access to healthy food? If any?**
+_Our school doesn’t participate in any specific programs here, but many of the surrounding schools participate in Blessings in a Backpack. Even when schools were closed on a Friday for Kentucky’s teacher “strike,” teachers and volunteers contributed food and time to replenish those backpacks and distribute or deliver them to students for the long weekend._
+
+### SUMMARY:
 
 ## Casey Steele-Campbell:
 Family Resource Center Coordinator at Richardsville Elementary: Bowling Green, Kentucky
