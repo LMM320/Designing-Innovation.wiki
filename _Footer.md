@@ -54,7 +54,7 @@ For Local Farmer What are the benefits of participating in a solution for food d
 
 For an urban gardener Why do you participate in an urban garden? How has your experience changed (or not changed) your ideas about food? What would you like people to know about urban gardens? What benefits do you believe you have received from growing your own food?
 
-The following links were useful when finding sources and inspiration for our project:
+# We conducted a bit of research and utilized these sites:
 
 https://www.miamiherald.com/living/food-drink/article99235392.html Using social media to raise awareness of food deserts.
 
@@ -62,7 +62,7 @@ https://feedingsouthflorida.org/our-programs/produce/ Feeding South Florida orga
 
 https://feedingsouthflorida.org/walmarts-fight-hunger-spark-change-campaign-benefits-feeding-south-florida/ Walmart joins campaign with Feeding South FL.
 
-My own findings including:
+_My own findings including:_
 
 https://www.ers.usda.gov/data/fooddesert/ Food desert tracker.
 
@@ -73,6 +73,8 @@ https://www.npr.org/sections/thesalt/2013/03/13/174112591/how-to-find-a-food-des
 https://www.ers.usda.gov/data-products/food-access-research-atlas/go-to-the-atlas/
 
 http://ufi.us.org/programs/gardens-for-schools/
+
+# To summarize our findings and next steps:
 
 Right now we are leaning towards the angle of how to bring help into the community and raising awareness to the general public. We were very inspired by the social media campaign and are continuing to research how technology and social media can continue to impact these communities. We hope to launch a project with this tech/social media focus.
 
