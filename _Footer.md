@@ -64,47 +64,37 @@ _How can social media and technology play a larger role in raising awareness of 
 4th Grade Teacher at Richardsville Elementary: Bowling Green, Kentucky
 
 **What is a food desert?**
-
 _A food desert is an area where people have trouble accessing healthy foods._
 
 **How do you think food access impacts health?**
-
 _I think it impacts health because what you put in your body is where you get your energy. It could cause major issues for a person if they are not able to get healthy foods. Eating healthy gives your body more energy compared to eating pre-packaged, processed food._
 
 
 **What do you think is missing to help address food deserts?**
-
 _I think an awareness in the community would help. There are places where people can access those healthy foods but they may not be aware of where to go. I think food education would be helpful as well. Children/young adults in schools should be taught the benefits of eating healthy._
 
 **Does your job/volunteer work help to address the food desert issue? And if so, how?**
-
 _We try to address the food desert but not in the healthiest way, in my opinion. We have a program, backpacks for education, that provides students with non-perishable food items to have over the weekends and long holiday breaks when necessary. We are at least providing children with food when there is none. However, I would like to be able to find better options to give them._
 
 **Are there organizations successful in addressing food deserts in your area? How are they accomplishing it?**
-
 _I honestly don’t know of any other organizations addressing the food desert situation. We have a Family Resource Coordinator at our school and she is where I learn about the program our school offers._
 
 
 **What is the biggest change that you would like to see within your community, in order to help eliminate food deserts?**
-
 _I would like to see some sort of educational program specifically with students and parents. It could overflow to the community as a whole but my students are my biggest concerns. I would like them to be knowledgeable about their options and know where to find healthy foods._
 
 **How can social media and technology play a larger role in raising awareness of food deserts?**
-
 _In this day and age, almost all of my students have access to some form of social media (their own or their parents). I think there could be some sort of free app created to show where healthy food is and give you a price range at that location._
 
 
 **How many students would you say are affected by food deserts within the program you volunteer for?**
-
 _Since we are a Title one school, I know many of our students are from low income homes that may just have enough to get by. We have about 75% of our students that receive free/reduced lunch and breakfast at our school._
 
 **How does being located within a food desert affect students?**
-
 _It affects every aspect of their education. If those basic needs aren’t met, they cannot learn anything. My students often share food at lunch. We have an extras table so that students who do not want certain things can lay them on the table for another student to come grab at no extra cost. It affects the health of my students when they are not able to get nutritious foods which in turn affects attendance._
 
 **What is the program’s outreach for those families that are affected by lack of access to healthy food? If any?**
-
-_Our Family Resource Coordinator is available for parents to contact and every day and works with many families to make sure the needs of our students are met with food, clothing, supplies, etc._ _
+_Our Family Resource Coordinator is available for parents to contact and every day and works with many families to make sure the needs of our students are met with food, clothing, supplies, etc._
 
 ### SUMMARY:
 _Holly is a very knowledgable teacher who understands her kids needs inside and outside of the classroom. Holly describes the current food desert issue as one that may not gain as much awareness but vital to education. She would like to see an educational program specifically with students and parents. One of the most powerful statements that was made, was that "It affects every aspect of their education. If those basic needs aren’t met, they cannot learn anything. My students often share food at lunch. We have an extras table so that students who do not want certain things can lay them on the table for another student to come grab at no extra cost. It affects the health of my students when they are not able to get nutritious foods which in turn affects attendance."._
@@ -121,10 +111,10 @@ _A food desert has to do with a lack of access to healthy._
 _Often times you see children that are more food defensive, willing to eat whatever is given to them. A lot of times you’ll see a rise in obesity and a lack of education about healthier foods just due to that lack of access._ 
 
 **What do you think is missing to help address food deserts?**
-_What I see missing from the Boys & Girls club is a lack of information not only to our members but information extended to the community about the need for healthier foods. The Boys & Girls club has very little funding as mostly runs on donations, most people donate junk foods. So basically we send kids home with stuff like canned soup and ramen noodles and pre packaged snacks like chips and cookies. _
+_What I see missing from the Boys & Girls club is a lack of information not only to our members but information extended to the community about the need for healthier foods. The Boys & Girls club has very little funding as mostly runs on donations, most people donate junk foods. So basically we send kids home with stuff like canned soup and ramen noodles and pre packaged snacks like chips and cookies._
 
 **Does your volunteer work help to address the food desert issue? And if so, how?**
-_I can only do so much as a worker, myself. We definitely try to fulfill the needs of our students, the main thing is focusing on that they even have food. It’s hard to communicate to people to bring in fruits and vegetables when those aren’t foods that last very long, people usually donate cheap and long lasting foods. _
+_I can only do so much as a worker, myself. We definitely try to fulfill the needs of our students, the main thing is focusing on that they even have food. It’s hard to communicate to people to bring in fruits and vegetables when those aren’t foods that last very long, people usually donate cheap and long lasting foods._
 
 **What is the biggest change that you would like to see within your community, in order to help eliminate food deserts?**
 _I would like to see more education of healthy foods, it would be incredible to start a garden but it definitely would take a lot of time and resources. We aren’t sure if it’s feasible but if someone were to volunteer their time and resources, I don't think anyone here would say no!_
@@ -140,28 +130,22 @@ _Our interview was cut short, but she expressed that many of the students are ve
 Louisville, Kentucky
 
 **What is a food desert?**
-
 _Lack of accessible healthy and nutritious foods._
 
 **How do you think food access impacts health?**
-
 _Food access greatly impacts health. The lack of nutritious food in impoverished areas leads to obesity and preventable diseases, including type two diabetes. _
 
 **What do you think is missing to help address food deserts?**
-
 _Supermarkets, bodegas, and farmers markets need to be integrated into food deserts. Educating residents of these areas would also be beneficial, teaching people to shop for and prepare healthy meals on a budget. _
 
 **Are there organizations successful in addressing food deserts in your area?**
-
 _Dare to care is working to provide nonperishable food items in the inner city. The table is a restaurant that is run completely by volunteers to prepare healthy meals on a pay what you can afford basis. A new store called oasis has recently opened, providing fresh fruits and veggies at greatly reduced prices from local farmers._ 
  
 
 **What is the biggest change that you would like to see within your community, in order to help eliminate lack of accessible healthy food?**
-
 _I would love to see a bigger effort made in inner city schools to provide food education, in addition to healthy food for meal programs. I would also love to see farmers markets bodegas begin to inhabit impoverished areas._
 
 **How can social media and technology play a larger role in raising awareness of food deserts?**
-
 _social media can be used to promote healthy lifestyles, and to educate those who aren’t familiar with food deserts and the struggle to access healthy foods in these areas. Advertising campaigns for healthy programs can reach a wider audience, and can promote a call to action for these efforts._
 
 ### SUMMARY:
