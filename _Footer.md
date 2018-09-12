@@ -184,7 +184,7 @@ _Social media, local organizations do an excellent job in getting information ou
 
 ### SUMMARY:
 
-_Coming Soon._
+_Debbie Harwood is someone that I had come into contact with over a post on Facebook searching for our stakeholder's and potential people to interview. She provided information on her position as a CHFS and her volunteer for many programs around BG, Ky. Her interview emphasized that programs within the community are great at getting information out but that many barriers remain and that there needs to be more funding for transportation and delivered meals._
 
 ## Melissa Miller:
 Parent & JCPS Teacher: Louisville, Kentucky
@@ -203,7 +203,7 @@ _Our school doesn’t participate in any specific programs here, but many of the
 
 ### SUMMARY:
 
-_Coming Soon._
+_Melissa is a parent and teacher, she acts as a wonderful example of our stakeholders. Melissa brought answers that focused mainly on the school aspect of our research, she provided information including: "More than 38% of our student population is considered at-risk through the Fee Waiver program, and a good portion live in the West End, which has been identified as a food desert for quite some time."_
 
 ## Casey Steele-Campbell:
 Family Resource Center Coordinator at Richardsville Elementary: Bowling Green, Kentucky
@@ -243,5 +243,5 @@ We filled out our project prep worksheet!
 # To summarize our findings and next steps:
 **As a group we came together to determine:**
 
-Right now we are leaning towards the angle of how to bring help into the community and raising awareness to the general public. We were very inspired by the social media campaign and are continuing to research how technology and social media can continue to impact these communities. We hope to launch a project with this tech/social media focus.
+Right now we are leaning towards the angle of how to bring help into the community and raising awareness to the general public. We were very inspired by the social media campaign and are continuing to research how technology and social media can continue to impact these communities. We hope to launch a project with this technology and social media drive that bring communities together. We would like to focus our campaign on health literacy, education for students, while also being culturally sensitive and understanding of each communities needs. The overall project must aim to design with each community and not for each community in order to be successful and overcome the challenges that can arise. 
 
