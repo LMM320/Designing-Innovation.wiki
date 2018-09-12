@@ -1,6 +1,6 @@
 **Project 1 : Whole Health, Whole Communities**
 
-# Our Beginning:
+# Our Beginning: 8/27/18-9/1/18
 
 At the beginning of our exploration, I was unaware of food deserts and the lack of accessible healthy food that many people struggle for. Our group began by first, educating me and then brainstorming who our potential stakeholders might be; who was part of a food desert. This research and brainstorming led us to immediately identify the affected areas _(including my alma mater)_, as well as the outreach programs, educational systems, and many others on the outside trying to bring awareness to the existence of food deserts.
 
@@ -58,7 +58,7 @@ _How can social media and technology play a larger role in raising awareness of 
 
 **For an urban gardener** _Why do you participate in an urban garden? How has your experience changed (or not changed) your ideas about food? What would you like people to know about urban gardens? What benefits do you believe you have received from growing your own food?_
 
-# Interviews:
+# Interviews: 9/2/18-9/8/18
 
 I took the time to look further into the Bowling green area, which is a huge food desert and my alma mater. I did this in order to gain information about the needs of the community, how it could differ from region to region. While also finding new connections:
 
@@ -214,7 +214,7 @@ _Coming Soon._
 
 _Coming Soon._
 
-# We conducted a bit of research and utilized these sites:
+# We conducted a bit of research and utilized these sites: 8/27/18-9/1/18
 
 https://www.miamiherald.com/living/food-drink/article99235392.html Using social media to raise awareness of food deserts.
 
@@ -234,13 +234,13 @@ https://www.ers.usda.gov/data-products/food-access-research-atlas/go-to-the-atla
 
 http://ufi.us.org/programs/gardens-for-schools/
 
-# After the interviews were conducted:
+# After the interviews were conducted: 9/8/18
 We filled out our project prep worksheet! 
 
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/project-prep-worksheet.jpg)
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-09-10%20at%205.13.53%20PM.png)
 
-# To summarize our findings and next steps:
+# To summarize our findings and next steps: 9/9/18
 **As a group we came together to determine:**
 
 Right now we are leaning towards the angle of how to bring help into the community and raising awareness to the general public. We were very inspired by the social media campaign and are continuing to research how technology and social media can continue to impact these communities. We hope to launch a project with this technology and social media drive that bring communities together. We would like to focus our campaign on health literacy, education for students, while also being culturally sensitive and understanding of each communities needs. The overall project must aim to design with each community and not for each community in order to be successful and overcome the challenges that can arise. 
