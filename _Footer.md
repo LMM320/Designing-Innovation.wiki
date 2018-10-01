@@ -245,3 +245,40 @@ We filled out our project prep worksheet!
 
 Right now we are leaning towards the angle of how to bring help into the community and raising awareness to the general public. We were very inspired by the social media campaign and are continuing to research how technology and social media can continue to impact these communities. We hope to launch a project with this technology and social media drive that bring communities together. We would like to focus our campaign on health literacy, education for students, while also being culturally sensitive and understanding of each communities needs. The overall project must aim to design with each community and not for each community in order to be successful and overcome the challenges that can arise. 
 
+# Empathy Mapping: 
+In class, we applied the technique of Empathy Mapping. We identified 3 empathy maps:
+
+
+
+Based on our empathy maps, we developed 3 Personas that would represent our targeted audience:
+
+# Personas: 
+Patrick, the University Professor: Developed by Mackenzie
+Anna, the Urban farmer: Developed by Deb
+Ashley, the 12 years old kid: Developed by Maria.
+
+
+
+# While my group created the personas I worked on our Concept Map
+The proposed solution is a Kit, which we have called the "Education Kitchen" Kit, which will be a set of different educational materials for school teacher to give to their students. 
+
+
+
+
+Some of the material that the kit will contain are:
+
+Activity book: Several activity book to give the students. They will contain fun information about health literacy and will be complemented with life experiences as going to the farm. It will also contain special images to be scanned by smart devices and see relevant information about fresh food using Augmented Reality.
+
+Seeds: Teachers will be able to give seed to their students to take home and start growing their own garden.
+
+Recipes: It will also contain easy recipes for kids to cook their own meals at home using what they know about fresh and healthy food.
+
+
+# User Scenarios
+Before developing the scenarios, we decided to make some changes of the personas that me had to adapt them to the concept idea of the product that we will propose.
+
+We have developed 3 scenarios for each of the personas stated.
+
+Mackenzie has worked on the scenario for Patrick, the school teacher.
+Deb has developed a scenario for Anna, the urban farmer. 
+Maria has developed a scenario for Ashley, the student.
