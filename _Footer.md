@@ -70,7 +70,7 @@ I took the time to look further into the Bowling green area, which is a huge foo
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-09-09%20at%207.43.36%20PM.png) 
 
 
-## Holly White:
+## **Holly White:**
 4th Grade Teacher at Richardsville Elementary: Bowling Green, Kentucky
 
 **What is a food desert?**
@@ -111,7 +111,7 @@ _Holly is a very knowledgeable teacher who understands her kids needs inside and
 
 
 
-## Lauren Hayden:
+## **Lauren Hayden:**
 Volunteer at Boys & Girls Club: Bowling Green, Kentucky
 
 **What is your definition of a food desert?**
@@ -136,7 +136,7 @@ _Everyone is connected on social media, many students and parents have access to
 ### SUMMARY:
 _Our interview was cut short, but she expressed that many of the students are very food defensive and would always want to take food home with them. Lauren expressed how students would not always be provided with the best food options. The boys and girls club only runs on donations and people don't always provide the healthiest food options, "So basically we send kids home with stuff like canned soup and ramen noodles and pre packaged snacks like chips and cookies." many of the students don't have accessible healthy foods within the area._
 
-## Katie Miller:
+## **Katie Miller:**
 Louisville, Kentucky
 
 **What is a food desert?**
@@ -160,7 +160,7 @@ _social media can be used to promote healthy lifestyles, and to educate those wh
 ### SUMMARY:
 Katie talked about in her interview with me about how she would love to see a bigger effort made in inner city schools to provide food education, in addition to healthy food for meal programs. I would also love to see farmers markets bodegas begin to inhabit impoverished areas. I also was able to learn about these two new stores, "The table is a restaurant that is run completely by volunteers to prepare healthy meals on a pay what you can afford basis. A new store called oasis has recently opened, providing fresh fruits and veggies at greatly reduced prices from local farmers." We also discussed how she believes "Advertising campaigns for healthy programs can reach a wider audience, and can promote a call to action for these efforts."
 
-## Debbie Harwood:
+## **Debbie Harwood:**
 CHFS & local volunteer: Bowling Green, Kentucky
 
 **What is a food desert?**
@@ -191,7 +191,7 @@ _Social media, local organizations do an excellent job in getting information ou
 
 _Debbie Harwood is someone that I had come into contact with over a post on Facebook searching for our stakeholder's and potential people to interview. She provided information on her position as a CHFS and her volunteer for many programs around BG, Ky. Her interview emphasized that programs within the community are great at getting information out but that many barriers remain and that there needs to be more funding for transportation and delivered meals._
 
-## Melissa Miller:
+## **Melissa Mler:**
 Parent & JCPS Teacher: Louisville, Kentucky
 
 **How can social media and technology play a larger role in raising awareness of food deserts?**
@@ -241,16 +241,16 @@ https://www.ers.usda.gov/data-products/food-access-research-atlas/go-to-the-atla
 
 http://ufi.us.org/programs/gardens-for-schools/
 
-# After the interviews were conducted: 
+# Project Prep Worksheet:
+After the interviews were conducted at the food market, we filled out our project prep worksheet! 
 _9/8/18_
-We filled out our project prep worksheet! 
 
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/project-prep-worksheet.jpg)
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-09-10%20at%205.13.53%20PM.png)
 
-# To summarize our findings and next steps: 
+# Summary of Work:
+To summarize our findings and next steps, as a group we came together to determine:
 _9/9/18_
-**As a group we came together to determine:**
 
 Right now we are leaning towards the angle of how to bring help into the community and raising awareness to the general public. We were very inspired by the social media campaign and are continuing to research how technology and social media can continue to impact these communities. We hope to launch a project with this technology and social media drive that bring communities together. We would like to focus our campaign on health literacy, education for students, while also being culturally sensitive and understanding of each communities needs. The overall project must aim to design with each community and not for each community in order to be successful and overcome the challenges that can arise. 
 
