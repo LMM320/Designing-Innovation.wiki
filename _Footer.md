@@ -248,7 +248,7 @@ Right now we are leaning towards the angle of how to bring help into the communi
 # Empathy Mapping: 
 In class, we applied the technique of Empathy Mapping. We identified 3 empathy maps:
 
-
+![](https://github.com/LMM320/Designing-Innovation/blob/master/41856015_291215708149089_5129177964973391872_n.jpg)
 
 Based on our empathy maps, we developed 3 Personas that would represent our targeted audience:
 
@@ -257,13 +257,12 @@ Patrick, the University Professor: Developed by Mackenzie
 Anna, the Urban farmer: Developed by Deb
 Ashley, the 12 years old kid: Developed by Maria.
 
+![](https://github.com/LMM320/Designing-Innovation/blob/master/Updated%20personas.jpg)
 
-
-# While my group created the personas I worked on our Concept Map
+# While my group created the personas I worked on our Concept Map:
 The proposed solution is a Kit, which we have called the "Education Kitchen" Kit, which will be a set of different educational materials for school teacher to give to their students. 
 
-
-
+![](https://github.com/LMM320/Designing-Innovation/blob/master/EducationKitchen.jpg)
 
 Some of the material that the kit will contain are:
 
@@ -274,11 +273,13 @@ Seeds: Teachers will be able to give seed to their students to take home and sta
 Recipes: It will also contain easy recipes for kids to cook their own meals at home using what they know about fresh and healthy food.
 
 
-# User Scenarios
+# User Scenarios:
 Before developing the scenarios, we decided to make some changes of the personas that me had to adapt them to the concept idea of the product that we will propose.
 
 We have developed 3 scenarios for each of the personas stated.
 
-Mackenzie has worked on the scenario for Patrick, the school teacher.
-Deb has developed a scenario for Anna, the urban farmer. 
-Maria has developed a scenario for Ashley, the student.
+* Mackenzie has worked on the scenario for Patrick, the school teacher.
+* Deb has developed a scenario for Anna, the urban farmer. 
+* Maria has developed a scenario for Ashley, the student.
+
+![](https://github.com/LMM320/Designing-Innovation/blob/master/IMG_20180924_0002.jpg)
