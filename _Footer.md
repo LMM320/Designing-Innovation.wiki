@@ -238,7 +238,8 @@ https://www.ers.usda.gov/data-products/food-access-research-atlas/go-to-the-atla
 
 http://ufi.us.org/programs/gardens-for-schools/
 
-# After the interviews were conducted: _9/8/18_
+# After the interviews were conducted: 
+_9/8/18_
 We filled out our project prep worksheet! 
 
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/project-prep-worksheet.jpg)
