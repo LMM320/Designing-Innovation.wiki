@@ -283,3 +283,7 @@ We have developed 3 scenarios for each of the personas stated.
 * Maria has developed a scenario for Ashley, the student.
 
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/IMG_20180924_0002.jpg)
+
+ # Creating the Kit:
+Deb & I met at the Library on Sept. 29th to begin working on what will be included in the kit. I began on the workbook, creating a template for the recipes and fun facts to be plugged in and then passed it off to Deb to finish. I then began to work on the rest of the design needs and kit. Creating the AR application in Sketch, the Poster, the cover of the "Teacher's Guide", a mockup of the box and the seeds. After adding them to the slide for our presentation where my group and I collaborated. Mackenzie and Maria took lead on the presentation doing an incredible job! 
+
