@@ -1,6 +1,6 @@
-**Project 1 : Whole Health, Whole Communities**
+**Project 1 : Anti-Social Network**
 
-# Our Beginning:  _8/27/18-9/1/18_
+# Project:  _8/27/18-9/1/18_
 
 At the beginning of our exploration, I was unaware of food deserts and the lack of accessible healthy food that many people struggle for. Our group began by first, educating me and then brainstorming who our potential stakeholders might be; who was part of a food desert. This research and brainstorming led us to immediately identify the affected areas _(including my alma mater)_, as well as the outreach programs, educational systems, and many others on the outside trying to bring awareness to the existence of food deserts.
 
