@@ -15,7 +15,8 @@ At the beginning of our exploration, I was unaware of food deserts and the lack 
 * Chefs
 and Many More!
 
-# We began with a few basic questions:
+# Basic Interview Questions:
+We began with a few basic questions.
 
 _What is a food desert?_
 
@@ -32,7 +33,8 @@ _What kind of cultural barriers exist to addressing food deserts?_
 
 _How can social media and technology play a larger role in raising awareness of food deserts?_
 
-# For individual interviews we have come up with the following questions that are catered to the specific individual:
+# Individual Interview Questions:
+For individual interviews we have come up with the following questions that are catered to the specific individual:
 
 **For Pediatrician:** _Do you have patients who live in food deserts? What common diseases do they have? Are these diseases directly related to unhealthy diet? Does other family member suffer from the same diseases as children? Who are the main source of health education (parents, school, friends) ? How would you help your patients to engage in health education?_
 
@@ -259,7 +261,8 @@ Ashley, the 12 years old kid: Developed by Maria.
 
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/Updated%20personas.jpg)
 
-# While my group created the personas I worked on our Concept Map:
+# Concept Map
+While my group created the personas I worked on our Concept Map:
 The proposed solution is a Kit, which we have called the "Education Kitchen" Kit, which will be a set of different educational materials for school teacher to give to their students. 
 
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/EducationKitchen.jpg)
