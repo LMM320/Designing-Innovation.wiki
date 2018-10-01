@@ -191,7 +191,7 @@ _Social media, local organizations do an excellent job in getting information ou
 
 _Debbie Harwood is someone that I had come into contact with over a post on Facebook searching for our stakeholder's and potential people to interview. She provided information on her position as a CHFS and her volunteer for many programs around BG, Ky. Her interview emphasized that programs within the community are great at getting information out but that many barriers remain and that there needs to be more funding for transportation and delivered meals._
 
-## **Melissa Mler:**
+## **Melissa Miller:**
 Parent & JCPS Teacher: Louisville, Kentucky
 
 **How can social media and technology play a larger role in raising awareness of food deserts?**
@@ -268,7 +268,7 @@ Ashley, the 12 years old kid: Developed by Maria.
 
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/Updated%20personas.jpg)
 
-# Concept Map
+# Concept Map:
 While my group created the personas I worked on our Concept Map:
 The proposed solution is a Kit, which we have called the "Education Kitchen" Kit, which will be a set of different educational materials for school teacher to give to their students. 
 
