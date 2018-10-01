@@ -7,7 +7,8 @@ At the beginning of our exploration, I was unaware of food deserts and the lack 
 
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/fooddeserts.JPG)
 
-# From there we researched potential stakeholders and came up with the following: 
+# Stakeholders:
+From there we researched potential stakeholders and came up with the following: 
 * Doctors
 * Dietitians
 * School Administrators
