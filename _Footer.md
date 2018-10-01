@@ -307,7 +307,7 @@ Maria's Niece and Nephew took the time to draw in our workbooks!
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/TEACHERSEDITION.jpg)
 
 ## Poster:
-![](https://github.com/LMM320/Designing-Innovation/blob/master/EdKitPoster.pdf)
+![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-10-01%20at%202.46.23%20PM.png)
 
 ## App:
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-10-01%20at%202.35.14%20PM.png)
