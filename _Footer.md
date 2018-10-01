@@ -218,7 +218,9 @@ _Coming Soon._
 
 _Coming Soon._
 
-# We conducted a bit of research and utilized these sites: 8/27/18-9/1/18
+# Sources:
+We conducted a bit of research and utilized these sites. 
+8/27/18-9/1/18
 
 https://www.miamiherald.com/living/food-drink/article99235392.html Using social media to raise awareness of food deserts.
 
