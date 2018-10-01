@@ -16,8 +16,8 @@ At the beginning of our exploration, I was unaware of food deserts and the lack 
 * Chefs
 and Many More!
 
-# Basic Interview Questions:
-We began with a few basic questions.
+# Basic Questions:
+We began with a few basic questions that we would ask **everyone**.
 
 _What is a food desert?_
 
@@ -34,8 +34,8 @@ _What kind of cultural barriers exist to addressing food deserts?_
 
 _How can social media and technology play a larger role in raising awareness of food deserts?_
 
-# Individual Interview Questions:
-For individual interviews we have come up with the following questions that are catered to the specific individual:
+# Individual Questions:
+For **individual** interviews we have come up with the following questions that are catered to the specific individual:
 
 **For Pediatrician:** _Do you have patients who live in food deserts? What common diseases do they have? Are these diseases directly related to unhealthy diet? Does other family member suffer from the same diseases as children? Who are the main source of health education (parents, school, friends) ? How would you help your patients to engage in health education?_
 
