@@ -49,7 +49,7 @@ Description.
 
 # Design Precedents:
 _10.21.2018_
-``
+</br>
 _My group and I have spent the day researching design precedents for our groups presentation on 10.22._
 _After interviewing Damian, our group had a short meeting via google hangout. Then after, I spent my time researching two design precedents and developing our group presentation. _
 
