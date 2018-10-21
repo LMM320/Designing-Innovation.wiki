@@ -24,6 +24,7 @@ Objective Here.
 
 # Stakeholders:
 _10.8.2018_
+
 In class we researched potential stakeholders and came up with a few of the following: 
 * ...
 * ...
