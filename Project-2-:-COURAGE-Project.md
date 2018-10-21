@@ -5,6 +5,10 @@
 * [Day of Research](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#day-of-research)
 * [Design Precedents](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#design-precedents)
 * [Interviews](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#interviews)
+* [Modeling]()
+* [User Scenarios]()
+* [Design Framework]()
+* [Mockups]()
 
 
 # Purpose:  
@@ -99,3 +103,29 @@ _10.11.2018_
 
 ## Summary:
 Summary of my interview with Damian.
+
+# Modeling:
+_Date TBD_
+
+## Audience
+## Personas
+## Concept Map
+
+# User Scenarios:
+_Date TBD_
+
+### Scenario 1
+### Scenario 2
+### Scenario 3
+
+## Key Functionality
+
+# Design Framework:
+_Date TBD_
+
+## Sitemap
+## User Flows
+## Wireframes
+
+# Mockups:
+_Date TBD_
