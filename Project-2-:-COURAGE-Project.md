@@ -70,9 +70,8 @@ Why it matters to our project?
 _10.11.2018 + 10.21.2018_
 
 ## Questions:
-_10.11.2018_
-
 ### Rosie Hidalgo:
+_10.11.2018_
 
 * How does gender bias impact policing?
 * What are some of the major gender biases that can be easily identified? 
@@ -102,9 +101,9 @@ Once things have been reformed, how do we let victims know that reforms have hap
 Summary of my interview with Rosie.
 
 ## Questions:
+### Damian Gonzalez:
 _10.11.2018_
 
-### Damian Gonzalez:
 * What is the COURAGE project’s biggest hurdle? 
 * Could you tell us more about the community kit that is being created through COURAGE?
 * What is COURAGE doing to help create resources for SA/DV victims and outreach for the community? What resources stand out to you? What do you believe could be worked on the most for improvement?
