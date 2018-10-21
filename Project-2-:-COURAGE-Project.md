@@ -1,1 +1,98 @@
-Hello!
+**Project 2 : COURAGE Project**
+* [Purpose]()
+* [Objective]()
+* [Stakeholder Mapping]()
+* [Day of Research]()
+* [Design Precedents]()
+* [Interviews]()
+
+
+# Purpose:  
+_10.8.2018_
+
+Purpose Here.
+
+
+# Objective:  
+_10.8.2018_
+
+Objective Here.
+
+# Stakeholders:
+_10.8.2018_
+In class we researched potential stakeholders and came up with a few of the following: 
+* ...
+* ...
+* ...
+
+Stakeholder map from in class discussion:
+![]()
+
+# Day of Research:
+_10.11.2018_
+
+Interview with Rosie:
+Description.
+
+Round Table Meeting:
+Description.
+
+Home Truth Screening:
+Description.
+
+Home Truth Q&A:
+Description.
+
+# Interviews:
+_10.11.2018 + 10.21.2018_
+
+## Questions:
+_10.11.2018_
+
+### Rosie Hidalgo:
+
+* How does gender bias impact policing?
+* What are some of the major gender biases that can be easily identified? 
+* What is the biggest improvement that you would like to see within LEA’s policies and responses to allegations of * sexual assault and domestic violence?
+* How can failing to respond appropriately to crimes, harm a particular gender?  
+* What interviewing tactics are there that encourage a victim to participate and provide facts about incidents?
+* What is the biggest improvement that you would like to see within LEA’s policies and responses to allegations of sexual assault and domestic violence?
+* How have law enforcement agencies reacted to policy changes that were proposed in the past? What is the roadblock between the policies being proposed and implementation? This can be at any level (local, state, federal).
+* Why does it seem as though reform regarding sexual assault and domestic violence isn't a high priority for LEAs?
+* How is technology already being used to aid LEA response to sexual assault and domestic violence? In what ways does technology fall short?
+Once things have been reformed, how do we let victims know that reforms have happened and build up trust in LEAs?
+* How effective are community-based domestic violence prevention and intervention networks at preventing violence and helping victims? As in, how does the presence of a strong community generally affect the cases of domestic violence and sexual assault locally?
+* How effectively are victims connected to the services that they need?
+* How do we as a community create more of an aware and intersectional gender lens? What is the greatest barrier to tackling this issue?
+* Are the victims always aware of the fact that they are sexually assaulted? Are there any situation where victims were not aware of that?
+* What kind of gender bias we are frequently encountered related to DV/SA？And how significant did they undermine the law enforcement to DV/SA?
+* Do you think it is necessary to have liaisons for certain communities (eg: LGBTQ, immigrant)?
+* Do you think the public has enough awareness and right cognition of the DV/SA and how to deal with it?
+* What’s the standard procedure should law enforcement go through to address those incidents? When it comes to intervening those incidents, does law enforcement have limitations? What are those limitations?
+* Were victims always willing to seek help from law? What made victims reluctant to seek law enforcement assistance in a DV/SA situation?
+* How often do assailants get away with punishments they deserved? 
+* Are the victims’ needs( incl. medical, emotional, safety and other needs)  well taken care of after the trauma immediately? How about 5 years,10 years or longer times later?
+* Are the resources addressing to the victims affordable to most people? 
+* Is there any ways that the law enforcement to DV/SA can reach out to the potential victims in advance, rather than wait until someone is assaulted? Do you think it will help to reduce those incidents?
+
+## Summary:
+Summary of my interview with Rosie.
+
+## Questions:
+_10.11.2018_
+
+### Damian Gonzalez:
+* What is the COURAGE project’s biggest hurdle? 
+* Could you tell us more about the community kit that is being created through COURAGE?
+* What is COURAGE doing to help create resources for SA/DV victims and outreach for the community? What resources stand out to you? What do you believe could be worked on the most for improvement?
+* How does COURAGE plan to implement their community outreach survey into daily life? What is the biggest challenge to implementation?
+* What is the biggest improvement that you would like to see within LEA’s policies and responses to allegations of sexual assault and domestic violence?
+* How have law enforcement agencies reacted to policy changes that were proposed in the past? What is the roadblock between the policies being proposed and implementation? This can be at any level (local, state, federal).
+* During the roundtable meeting, there was a lot of talk about “a trauma informed way to deal with victims”, in what ways is trauma being studied and understood? 
+* How effective are community-based domestic violence prevention and intervention networks at preventing violence and helping victims? As in, how does the presence of a strong community generally affect the cases of domestic violence and sexual assault locally?
+* How effectively are victims connected to the services that they need? How often is there follow up to these victims?
+* How do we reach out to communities in advance? (During the roundtable meeting, it was brought up that in some communities there are issues with going to the police or seeking any kind of refuge for sexual assault “it’s considered a crime in itself to tell someone”, how do we tackle this issue?)
+* How do we as a community create more of an aware and intersectional gender lens? What is the greatest barrier to tackling this issue?
+
+## Summary:
+Summary of my interview with Damian.
