@@ -49,6 +49,21 @@ Description.
 
 # Design Precedents:
 _10.21.2018_
+_My group and I have spent the day researching design precedents for our groups presentation on 10.22._
+_After interviewing Damian, our group had a short meeting via google hangout. Then after, I spent my time researching two design precedents and developing our group presentation. _
+
+**Here are my two design precedents:**
+
+Design Precedents #1:
+Link.
+Description.
+Why it matters to our project?
+
+
+Design Precedents #2:
+Link.
+Description.
+Why it matters to our project?
 
 # Interviews:
 _10.11.2018 + 10.21.2018_
