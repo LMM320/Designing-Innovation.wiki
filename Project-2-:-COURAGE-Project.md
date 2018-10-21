@@ -58,13 +58,13 @@ _My group and I have spent the day researching design precedents for our groups 
 Design Precedents #1:
 Link.
 Description.
-Why it matters to our project?
+How does this impact our project?
 
 
 Design Precedents #2:
 Link.
 Description.
-Why it matters to our project?
+How does this impact our project?
 
 # Interviews:
 _10.11.2018 + 10.21.2018_
