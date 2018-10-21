@@ -1,14 +1,1 @@
- ## Documentation Map for Project 1
-* [Project](https://github.com/LMM320/Designing-Innovation/wiki#project)
-* [Stakeholders](https://github.com/LMM320/Designing-Innovation/wiki#stakeholders)
-* [Basic Questions](https://github.com/LMM320/Designing-Innovation/wiki#basic-questions)
-* [Individual Questions](https://github.com/LMM320/Designing-Innovation/wiki#individual-questions)
-* [Interviews](https://github.com/LMM320/Designing-Innovation/wiki#interviews)
-* [Sources](https://github.com/LMM320/Designing-Innovation/wiki#sources)
-* [Project Prep](https://github.com/LMM320/Designing-Innovation/wiki#project-prep-worksheet)
-* [Summary](https://github.com/LMM320/Designing-Innovation/wiki#summary-of-work)
-* [Empathy Mapping](https://github.com/LMM320/Designing-Innovation/wiki#empathy-mapping)
-* [Personas](https://github.com/LMM320/Designing-Innovation/wiki#personas)
-* [Concept Map](https://github.com/LMM320/Designing-Innovation/wiki#concept-map)
-* [User Scenarios](https://github.com/LMM320/Designing-Innovation/wiki#user-scenarios)
-* [Creating the Kit](https://github.com/LMM320/Designing-Innovation/wiki#creating-the-kit)
+ 
