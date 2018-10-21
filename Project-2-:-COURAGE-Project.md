@@ -1,10 +1,10 @@
 **Project 2 : COURAGE Project**
-* [Purpose]()
-* [Objective]()
-* [Stakeholder Mapping]()
-* [Day of Research]()
-* [Design Precedents]()
-* [Interviews]()
+* [Purpose](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#purpose)
+* [Objective](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#objective)
+* [Stakeholder Mapping](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#stakeholders)
+* [Day of Research](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#day-of-research)
+* [Design Precedents](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#design-precedents)
+* [Interviews](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#interviews)
 
 
 # Purpose:  
@@ -42,6 +42,9 @@ Description.
 
 Home Truth Q&A:
 Description.
+
+# Design Precedents:
+_10.21.2018_
 
 # Interviews:
 _10.11.2018 + 10.21.2018_
