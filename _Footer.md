@@ -1,4 +1,4 @@
- ## Documentation Map
+ ## Documentation Map for Project 1
 * [Project](https://github.com/LMM320/Designing-Innovation/wiki#project)
 * [Stakeholders](https://github.com/LMM320/Designing-Innovation/wiki#stakeholders)
 * [Basic Questions](https://github.com/LMM320/Designing-Innovation/wiki#basic-questions)
