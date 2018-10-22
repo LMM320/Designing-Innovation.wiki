@@ -1,5 +1,5 @@
 **Project 2 : COURAGE Project**
-* [Purpose](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#purpose)
+* [Purpose]()
 * [Objective](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#objective)
 * [Stakeholder Mapping](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#stakeholders)
 * [Day of Research](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#day-of-research)
