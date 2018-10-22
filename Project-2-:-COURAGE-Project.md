@@ -110,7 +110,18 @@ Once things have been reformed, how do we let victims know that reforms have hap
 * Is there any ways that the law enforcement to DV/SA can reach out to the potential victims in advance, rather than wait until someone is assaulted? Do you think it will help to reduce those incidents?
 
 ## Summary:
-Summary of my interview with Rosie.
+
+The Courage and policing project is working on addressing DVSA from grass roots and from local and state coalitions, working together to make a difference. In addition to coalitions, there are other community based organizations and stakeholders who want access to safety and justice. The Courage Project is working to provide them with information on the department of justice guidance, the Jessica Lanham case, and the resources and tools that are useful at all levels. There are three legs to the problem, passing laws, providing the services that are needed to ensure the laws are followed, and also changing the social norms. All of which take time and effort. 
+
+_Rosie asked the hard hitting questions:_
+
+How do we call attention to: 
+a. The need to improve the response to SA and DV?
+b. How do we put resources into the hands of the community to be partners in that effort? What does that partnership look like of community and stakeholders?
+c. How do we link people to resources?
+
+
+How do we talk about healthy relationships, how do we offer the resources that are needed, how do we mobilize communities, how do we mobilize men to hold other men accountable? 
 
 ## Questions:
 ### Damian Gonzalez:
@@ -129,7 +140,10 @@ _10.11.2018_
 * How do we as a community create more of an aware and intersectional gender lens? What is the greatest barrier to tackling this issue?
 
 ## Summary:
-Summary of my interview with Damian.
+COURAGE's goal is to bridge the gap between law enforcement and women in marginalized communities. Different communities have different cultures around DV/SA, and the police don't know how to deal with it. Police are also criminalizing victims who act out in self defense, and victims that are also sex workers.
+Big issue that COURAGE has right now: disseminating surveys out to the public.
+Officers need a guideline for how to respond to DV/SA in general, and how to respond to different communities specifically (the info from the survey will be used to figure that response out)
+Resources for both law enforcement agencies and victimized communities for spreading info about these topics.
 
 # Modeling:
 _Date TBD_
