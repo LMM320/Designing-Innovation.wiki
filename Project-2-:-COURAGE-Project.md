@@ -1,14 +1,14 @@
 **Project 2 : COURAGE Project**
-* [Purpose](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#purpose)
-* [Objective](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#objective)
-* [Stakeholder Mapping](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#stakeholders)
-* [Day of Research](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#day-of-research)
-* [Design Precedents](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#design-precedents)
-* [Interviews](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#interviews)
+* [Purpose](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project#purpose)
+* [Objective](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project#objective)
+* [Stakeholder Mapping](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project#stakeholders)
+* [Day of Research](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project#day-of-research)
+* [Design Precedents](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project#design-precedents)
+* [Interviews](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project#interviews)
 * [Modeling](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-:-COURAGE-Project#modeling)
-* [User Scenarios](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#user-scenarios)
-* [Design Framework](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#design-framework)
-* [Mockups](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#mockups)
+* [User Scenarios](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project#user-scenarios)
+* [Design Framework](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project#design-framework)
+* [Mockups](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project#mockups)
 
 
 # Purpose:  
