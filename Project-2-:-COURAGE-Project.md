@@ -26,9 +26,13 @@ Objective Here.
 _10.8.2018_
 
 In class we researched potential stakeholders and came up with a few of the following: 
-* ...
-* ...
-* ...
+* law enforcement 
+* survivors
+* medical professionals 
+* judges
+* activists
+* marginalized communities
+* and many others..,
 
 Stakeholder map from in class discussion:
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-10-22%20at%204.07.20%20PM.png)
