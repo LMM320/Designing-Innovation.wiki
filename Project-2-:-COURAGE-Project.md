@@ -31,7 +31,7 @@ In class we researched potential stakeholders and came up with a few of the foll
 * ...
 
 Stakeholder map from in class discussion:
-![]()
+![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-10-22%20at%204.07.20%20PM.png)
 
 # Day of Research:
 _10.11.2018_
@@ -60,6 +60,10 @@ Design Precedents #1:
 
 This video is an advertising movement to ring the doorbell of a neighbor experiencing Domestic Violence. The video encourages people to take the time to ring the doorbell when they hear a violent situation happening, this is in order to ensure that a witness is present and to help stop the violence with a simple task of asking for sugar, or delivering “wrongly delivered mail”
 
+### Rose, Bud, Thorn Activity:
+
+![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-10-22%20at%203.55.29%20PM.png)
+
 This design precedent helps to lead to the development of other ideas similar to this video. Ideas that help to encourage communities to address domestic violence and sexual assault in a very simplistic way. This is somewhat similar to the educational Tea video.
 
 
@@ -70,6 +74,10 @@ Design Precedents #2:
 This is a secret app that has been downloaded by 24% of all women in Turkey, the app disguises itself in order to protect women from domestic violence. The app allows for women to gather the information that they need about what to do next when facing a domestic violence or sexual assault attack. The app allows for women to alert 3 other people in an event, in order to contact loved ones to let them know about their situation. The app also offers secret videos that have hidden messages within them in order to inform those who have the app about updates to evolve the app and to remain a secret to all women.
 
 This may not be necessary for all women in america; but maybe creating an application like this could help women in communities where it is deemed a crime in itself to go to the police. Those who may be judged critically by their community or family and would allow for them to discreetly receive help from medical, psychologist, or other professionals.
+
+### Rose, Bud, Thorn Activity:
+
+![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-10-22%20at%204.06.24%20PM.png)
 
 # Interviews:
 _10.11.2018 + 10.21.2018_
