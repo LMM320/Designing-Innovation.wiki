@@ -1,14 +1,14 @@
 **Project 2 : COURAGE Project**
-* [Purpose](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project#purpose)
-* [Objective](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project#objective)
-* [Stakeholder Mapping](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project#stakeholders)
-* [Day of Research](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project#day-of-research)
-* [Design Precedents](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project#design-precedents)
-* [Interviews](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project#interviews)
+* [Purpose](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#purpose)
+* [Objective](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#objective)
+* [Stakeholder Mapping](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#stakeholders)
+* [Day of Research](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#day-of-research)
+* [Design Precedents](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#design-precedents)
+* [Interviews](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#interviews)
 * [Modeling](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-:-COURAGE-Project#modeling)
-* [User Scenarios](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project#user-scenarios)
-* [Design Framework](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Projectdesign-framework)
-* [Mockups](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project#mockups)
+* [User Scenarios](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#user-scenarios)
+* [Design Framework](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#design-framework)
+* [Mockups](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#mockups)
 
 
 # Purpose:  
@@ -56,15 +56,20 @@ _My group and I have spent the day researching design precedents for our groups 
 **Here are my two design precedents:**
 
 Design Precedents #1:
-Link.
-Description.
-How does this impact our project?
+[Ring the Bell - (Video)](https://www.youtube.com/watch?v=qAYDmZ19nG4&feature=youtu.be)
+
+This video is an advertising movement to ring the doorbell of a neighbor experiencing Domestic Violence. The video encourages people to take the time to ring the doorbell when they hear a violent situation happening, this is in order to ensure that a witness is present and to help stop the violence with a simple task of asking for sugar, or delivering “wrongly delivered mail”
+
+This design precedent helps to lead to the development of other ideas similar to this video. Ideas that help to encourage communities to address domestic violence and sexual assault in a very simplistic way. This is somewhat similar to the educational Tea video.
+
 
 
 Design Precedents #2:
-Link.
-Description.
-How does this impact our project?
+[Vodafone - "Between Us" - (Application)](https://www.behance.net/gallery/27547075/Vodafone-Red-Light-Application-Between-Us)
+
+This is a secret app that has been downloaded by 24% of all women in Turkey, the app disguises itself in order to protect women from domestic violence. The app allows for women to gather the information that they need about what to do next when facing a domestic violence or sexual assault attack. The app allows for women to alert 3 other people in an event, in order to contact loved ones to let them know about their situation. The app also offers secret videos that have hidden messages within them in order to inform those who have the app about updates to evolve the app and to remain a secret to all women.
+
+This may not be necessary for all women in america; but maybe creating an application like this could help women in communities where it is deemed a crime in itself to go to the police. Those who may be judged critically by their community or family and would allow for them to discreetly receive help from medical, psychologist, or other professionals.
 
 # Interviews:
 _10.11.2018 + 10.21.2018_
