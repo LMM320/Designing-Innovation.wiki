@@ -161,6 +161,13 @@ This is placeholder text for a description.
 _10.22.18_
 ### Empathy Mapping
 About Empathy Mapping.
+
+![](https://github.com/LMM320/Designing-Innovation/blob/master/IMG_0236.JPG) ![](https://github.com/LMM320/Designing-Innovation/blob/master/IMG_0240.JPG)
+
+![](https://github.com/LMM320/Designing-Innovation/blob/master/Image%20from%20iOS.jpg)
+
+![](https://github.com/LMM320/Designing-Innovation/blob/master/IMG_0244.JPG)
+
 ### Persona
 This is placeholder text for a Persona. 
 ### Persona
