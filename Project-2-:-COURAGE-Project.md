@@ -60,7 +60,7 @@ Design Precedents #1:
 
 This video is an advertising movement to ring the doorbell of a neighbor experiencing Domestic Violence. The video encourages people to take the time to ring the doorbell when they hear a violent situation happening, this is in order to ensure that a witness is present and to help stop the violence with a simple task of asking for sugar, or delivering “wrongly delivered mail”
 
-### Rose, Bud, Thorn Activity:
+##### Rose, Bud, Thorn Activity:
 
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-10-22%20at%203.55.29%20PM.png)
 
@@ -75,7 +75,7 @@ This is a secret app that has been downloaded by 24% of all women in Turkey, the
 
 This may not be necessary for all women in america; but maybe creating an application like this could help women in communities where it is deemed a crime in itself to go to the police. Those who may be judged critically by their community or family and would allow for them to discreetly receive help from medical, psychologist, or other professionals.
 
-### Rose, Bud, Thorn Activity:
+##### Rose, Bud, Thorn Activity:
 
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-10-22%20at%204.06.24%20PM.png)
 
