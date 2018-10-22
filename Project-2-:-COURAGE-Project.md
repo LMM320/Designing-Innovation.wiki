@@ -157,8 +157,15 @@ This is placeholder text for a description.
 
 ## Audience
 This is placeholder text for a description. 
-## Personas
-This is placeholder text for a description. 
+## Personas + Empathy Mapping
+### Empathy Mapping
+About Empathy Mapping.
+### Persona
+This is placeholder text for a Persona. 
+### Persona
+This is placeholder text for a Persona. 
+### Persona
+This is placeholder text for a Persona. 
 ## Concept Map
 This is placeholder text for a description. 
 
