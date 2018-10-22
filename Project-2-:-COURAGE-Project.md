@@ -14,7 +14,7 @@
 # Purpose:  
 _10.8.2018_
 
-Purpose Here.
+Design a system to enhance how law enforcement and communities in which they police, handle  sexual assault and domestic violence. To break down gender bias and to create a more aware and trauma informed law enforcement-community alliance. 
 
 
 # Objective:  
