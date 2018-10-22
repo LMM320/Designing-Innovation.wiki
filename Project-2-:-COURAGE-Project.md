@@ -60,12 +60,11 @@ Design Precedents #1:
 
 This video is an advertising movement to ring the doorbell of a neighbor experiencing Domestic Violence. The video encourages people to take the time to ring the doorbell when they hear a violent situation happening, this is in order to ensure that a witness is present and to help stop the violence with a simple task of asking for sugar, or delivering “wrongly delivered mail”
 
+This design precedent helps to lead to the development of other ideas similar to this video. Ideas that help to encourage communities to address domestic violence and sexual assault in a very simplistic way. This is somewhat similar to the educational Tea video.
+
 ##### Rose, Bud, Thorn Activity:
 
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-10-22%20at%203.55.29%20PM.png)
-
-This design precedent helps to lead to the development of other ideas similar to this video. Ideas that help to encourage communities to address domestic violence and sexual assault in a very simplistic way. This is somewhat similar to the educational Tea video.
-
 
 
 Design Precedents #2:
