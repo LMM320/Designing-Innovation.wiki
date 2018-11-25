@@ -151,16 +151,15 @@ Officers need a guideline for how to respond to DV/SA in general, and how to res
 Resources for both law enforcement agencies and victimized communities for spreading info about these topics.
 
 # Modeling:
-_Date TBD_
-
-This is placeholder text for a description. 
+_10.22.18_
 
 ## Audience
-This is placeholder text for a description. 
+Our audience for the Accountability App are victims of DV/SA who were treated poorly and not taken seriously by law enforcement, law enforcement officers (but mainly police executives), and members of the concerned general public.
+
 ## Personas + Empathy Mapping
 _10.22.18_
 ### Empathy Mapping
-About Empathy Mapping.
+In class, we conducted the beginning stages of our Empathy Mapping:
 
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/IMG_0236.JPG) ![](https://github.com/LMM320/Designing-Innovation/blob/master/IMG_0240.JPG)
 
