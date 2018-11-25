@@ -187,16 +187,44 @@ Linda, the victim, is assaulted by her partner who is also her colleague. She bi
 This is placeholder text for a description. 
 
 # User Scenarios:
-_Date TBD_
+_11.5.18_
 
 This is placeholder text about our scenarios. 
 
 ### Scenario 1
-This is placeholder text for a scenario. 
+#### Victim & Advocate
+
+**The victim is seeking advocacy & using the application to report a case. **
+
+Linda, the victim of DV/SA case is unsatisfied with her treatment by the police. She enters her case number into the app. Then, she is taken to a page where she can leave a comment regarding her case and take a quick survey. The victim can then get connected to an advocate group. Here, the stakeholder is the victim.
+
+The victim is then providing helpful information into the app while still remaining anonymous.
+
+The app utilizes this information with her permission to anonymously provide statistics for the area, the department, as well as the officer. The app then provides the victim with local advocacy organizations, including the numbers and names of advocates. 
+
+![]()
+ 
 ### Scenario 2
-This is placeholder text for a scenario. 
+#### Member of the Community
+
+**A member of the community looks at the statistics & leaves a suggestion.**
+
+A member of the public looks at the statistics. Here there are statistics that compare multiple demographics, showing info like number of cases left open, number of cases dismissed, etc.
+
+The member of the public notices something in the statistics they think needs improvement. The person leaves a suggestion in the suggestion box for something the police could do to improve. 
+
+![]()
+
 ### Scenario 3
-This is placeholder text for a scenario. 
+#### Police Officer
+
+**Police officer is utilizing the Live Stream feature within the application.**
+
+A police executive uses the livestream feature to tell the public about changes they are implementing. The livestream feature is designed to be useable even for people who aren’t experienced with technology.
+
+He reads some feedback from the public as it comes in (during the livestream), and he can answer their questions live. 
+
+![]()
 
 ## Key Functionality
 This is placeholder text, about the Key Functionalities.
