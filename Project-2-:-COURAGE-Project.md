@@ -171,17 +171,17 @@ In class, we conducted the beginning stages of our Empathy Mapping:
 #### Police Officer Diaz:
 Diaz the police officer, this is our persona of a police officer who works primarily in the field. 
 He is young and has a lot to learn, but ultimately means well.
-![]()
+![](https://github.com/LMM320/Designing-Innovation/blob/master/P.O.%20persona.png)
 
 ### Persona 2
 #### Police Chief Frank:
 Frank the newly appointed police chief. He wants to help improve accountability and help the community, but he doesn’t have the time or information to do so effectively.
-![]()
+![](https://github.com/LMM320/Designing-Innovation/blob/master/C.O.P%20persona.png)
 
 ### Persona 3
 #### Linda the Victim:
 Linda, the victim, is assaulted by her partner who is also her colleague. She biggest frustration is that she felt that she has no reliable resource to turn to. 
-![]()
+![](https://github.com/LMM320/Designing-Innovation/blob/master/victim%20persona.png)
 
 ## Concept Map
 Our design concept came from one of our group meetings and "How Might We" 
@@ -234,15 +234,15 @@ Our solution is an app to improve police accountability, using these three Key F
 * Third, the police would have live streams, where the public (and/or advocacy groups using accounts from the public forum) could pressure the police into changing their policies.
 
 # Design Framework:
-_Date TBD_
+_11.5.18_
 
-This is placeholder text for our Design Framework Description. 
+The group met every Thursday for a few hours in order to discuss the overall goals and functionality of our application, here are the results: 
 
 ## Sitemap
-This is placeholder text, about the sitemap.
+The group came together during the Design IDEO methods and started to design the site map.
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/img_0389.jpg)
-![]()
-![]()
+![](https://github.com/LMM320/Designing-Innovation/blob/master/IMG_0390.JPG)
+![](https://github.com/LMM320/Designing-Innovation/blob/master/IMG_0388.JPG)
 
 ## User Flows
 This is placeholder text, about the user flow.
