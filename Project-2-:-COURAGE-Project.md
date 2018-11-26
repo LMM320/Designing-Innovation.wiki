@@ -245,6 +245,6 @@ This is placeholder text, about the user flow.
 This is placeholder text, about our wireframes.
 
 # Mockups:
-_Date TBD_
+_11.13.18_
 
-Insert Mockup Images here.
+[Prototype](https://sketch.cloud/s/PxeWj/3OO2LLz/play)
