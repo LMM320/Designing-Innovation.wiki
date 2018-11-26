@@ -45,11 +45,12 @@ _10.11.2018_
 
 The Courage and policing project is working on addressing DVSA from grass roots and from local and state coalitions, working together to make a difference. In addition to coalitions, there are other community based organizations and stakeholders who want access to safety and justice. The Courage Project is working to provide them with information on the department of justice guidance, the Jessica Lanham case, and the resources and tools that are useful at all levels. There are three legs to the problem, passing laws, providing the services that are needed to ensure the laws are followed, and also changing the social norms. All of which take time and effort.
 
-_**Rosie asked hard hitting questions such as:**_
-_How do we call attention to: _
-* The need to improve the response to SA and DV?
-* How do we put resources into the hands of the community to be partners in that effort? What does that partnership look like of community and stakeholders?
-* How do we link people to resources?
+**_Rosie asked the hard hitting questions:_**
+
+_How do we call attention to:_ 
+a. The need to improve the response to SA and DV?
+b. How do we put resources into the hands of the community to be partners in that effort? What does that partnership look like of community and stakeholders?
+c. How do we link people to resources?
 
 How do we talk about healthy relationships, how do we offer the resources that are needed, how do we mobilize communities, how do we mobilize men to hold other men accountable? 
 
@@ -133,15 +134,7 @@ Once things have been reformed, how do we let victims know that reforms have hap
 
 The Courage and policing project is working on addressing DVSA from grass roots and from local and state coalitions, working together to make a difference. In addition to coalitions, there are other community based organizations and stakeholders who want access to safety and justice. The Courage Project is working to provide them with information on the department of justice guidance, the Jessica Lanham case, and the resources and tools that are useful at all levels. There are three legs to the problem, passing laws, providing the services that are needed to ensure the laws are followed, and also changing the social norms. All of which take time and effort. 
 
-_Rosie asked the hard hitting questions:_
-
-How do we call attention to: 
-a. The need to improve the response to SA and DV?
-b. How do we put resources into the hands of the community to be partners in that effort? What does that partnership look like of community and stakeholders?
-c. How do we link people to resources?
-
-
-How do we talk about healthy relationships, how do we offer the resources that are needed, how do we mobilize communities, how do we mobilize men to hold other men accountable? 
+"How do we talk about healthy relationships, how do we offer the resources that are needed, how do we mobilize communities, how do we mobilize men to hold other men accountable?"
 
 ## Questions:
 ### Damian Gonzalez:
