@@ -248,7 +248,7 @@ This is placeholder text, about our wireframes.
 _11.13.18_
 
 ### Final Thoughts:
-**WHY THIS APP IS IMPORTANT? HOW DOES IT MAKE A DIFFERENCE? **
+**WHY THIS APP IS IMPORTANT? HOW DOES IT MAKE A DIFFERENCE?**
 
 COURAGE's goal is to bridge the gap between law enforcement and marginalized communities. 
 OUR APP , aligns with this goal. This process allowed us to see that there was a missing link between the community and law enforcement. Law enforcement needed to have a platform to listen to the community and the community needed a platform to have a voice in order to communicate with Law enforcement.
