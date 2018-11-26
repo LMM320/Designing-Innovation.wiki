@@ -41,7 +41,7 @@ Stakeholder map from in class discussion:
 # Day of Research:
 _10.11.2018_
 
-Interview with Rosie:
+**Interview with Rosie:**
 
 The Courage and policing project is working on addressing DVSA from grass roots and from local and state coalitions, working together to make a difference. In addition to coalitions, there are other community based organizations and stakeholders who want access to safety and justice. The Courage Project is working to provide them with information on the department of justice guidance, the Jessica Lanham case, and the resources and tools that are useful at all levels. There are three legs to the problem, passing laws, providing the services that are needed to ensure the laws are followed, and also changing the social norms. All of which take time and effort.
 
@@ -53,15 +53,16 @@ _How do we call attention to: _
 
 How do we talk about healthy relationships, how do we offer the resources that are needed, how do we mobilize communities, how do we mobilize men to hold other men accountable? 
 
-Round Table Meeting:
-Description.
+**Round Table Meeting:**
+The round table meeting was very beneficial to be in a room surrounded by advocates and lawyers talking about how we can all come together to make a difference. It was incredible to see the impact that all of these people contributed, COURAGE asked everyone to examine the surveys they were set to release over the next month. These are the notes below on this very topic: 
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-11-25%20at%208.35.57%20PM.png)
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-11-25%20at%208.36.05%20PM.png)
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-11-25%20at%208.36.14%20PM.png)
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-11-25%20at%208.36.23%20PM.png)
 
-Home Truth Screening:
-Description.
+**Home Truth Screening:**
+The screening was a very emotional film, that reinforced just what Rosie discussed in our interview. The main point that was driven home for me, was that "A law is not worth the piece of paper that it is written on, if the laws are not enforced"
+
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-11-25%20at%208.45.45%20PM.png)
 
 Home Truth Q&A:
