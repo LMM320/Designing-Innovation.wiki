@@ -269,10 +269,8 @@ This is placeholder text, about the user flow.
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-11-25%20at%208.34.50%20PM.png)
 
 ## Wireframes
-This is placeholder text, about our wireframes.
-![]()
-![]()
-![]()
+Our wireframes:
+![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-11-11%20at%209.34.56%20PM.png)
 
 # Mockups:
 _11.13.18_
