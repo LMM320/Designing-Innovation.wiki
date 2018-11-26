@@ -184,11 +184,8 @@ Linda, the victim, is assaulted by her partner who is also her colleague. She bi
 ![]()
 
 ## Concept Map
-Our design concept came from one of our group meetings and IDEO methods. 
-![]()
-![]()
-![]()
-![]()
+Our design concept came from one of our group meetings and "How Might We" 
+![](https://github.com/LMM320/Designing-Innovation/blob/master/howMightWe.pdf)
 
 # User Scenarios:
 _11.5.18_
@@ -206,7 +203,7 @@ The victim is then providing helpful information into the app while still remain
 
 The app utilizes this information with her permission to anonymously provide statistics for the area, the department, as well as the officer. The app then provides the victim with local advocacy organizations, including the numbers and names of advocates. 
 
-![]()
+![](https://github.com/LMM320/Designing-Innovation/blob/master/Untitled-3.pdf)
  
 ### Scenario 2
 #### Member of the Community
@@ -217,7 +214,7 @@ A member of the public looks at the statistics. Here there are statistics that c
 
 The member of the public notices something in the statistics they think needs improvement. The person leaves a suggestion in the suggestion box for something the police could do to improve. 
 
-![]()
+![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-11-05%20at%202.42.16%20PM.png)
 
 ### Scenario 3
 #### Police Officer
@@ -228,7 +225,7 @@ A police executive uses the livestream feature to tell the public about changes 
 
 He reads some feedback from the public as it comes in (during the livestream), and he can answer their questions live. 
 
-![]()
+![](https://github.com/LMM320/Designing-Innovation/blob/master/policeOfficerStoryboard-01.png)
 
 ## Key Functionality
 Our solution is an app to improve police accountability, using these three Key Functionalities:
@@ -243,10 +240,21 @@ This is placeholder text for our Design Framework Description.
 
 ## Sitemap
 This is placeholder text, about the sitemap.
+![](https://github.com/LMM320/Designing-Innovation/blob/master/img_0389.jpg)
+![]()
+![]()
+
 ## User Flows
 This is placeholder text, about the user flow.
+![]()
+![]()
+![]()
+
 ## Wireframes
 This is placeholder text, about our wireframes.
+![]()
+![]()
+![]()
 
 # Mockups:
 _11.13.18_
