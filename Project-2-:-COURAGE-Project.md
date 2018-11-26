@@ -184,12 +184,16 @@ Linda, the victim, is assaulted by her partner who is also her colleague. She bi
 ![]()
 
 ## Concept Map
-This is placeholder text for a description. 
+Our design concept came from one of our group meetings and IDEO methods. 
+![]()
+![]()
+![]()
+![]()
 
 # User Scenarios:
 _11.5.18_
 
-This is placeholder text about our scenarios. 
+Each group member took on one persona and one scenario. We found a way to utilize all of our original personas and develop a concept that can be useful to everyone. The scenario I worked on was the Victim & Advocate scenario, found below:
 
 ### Scenario 1
 #### Victim & Advocate
