@@ -42,16 +42,30 @@ Stakeholder map from in class discussion:
 _10.11.2018_
 
 Interview with Rosie:
-Description.
+
+The Courage and policing project is working on addressing DVSA from grass roots and from local and state coalitions, working together to make a difference. In addition to coalitions, there are other community based organizations and stakeholders who want access to safety and justice. The Courage Project is working to provide them with information on the department of justice guidance, the Jessica Lanham case, and the resources and tools that are useful at all levels. There are three legs to the problem, passing laws, providing the services that are needed to ensure the laws are followed, and also changing the social norms. All of which take time and effort.
+
+_**Rosie asked hard hitting questions such as:**_
+_How do we call attention to: _
+* The need to improve the response to SA and DV?
+* How do we put resources into the hands of the community to be partners in that effort? What does that partnership look like of community and stakeholders?
+* How do we link people to resources?
+
+How do we talk about healthy relationships, how do we offer the resources that are needed, how do we mobilize communities, how do we mobilize men to hold other men accountable? 
 
 Round Table Meeting:
 Description.
+![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-11-25%20at%208.35.57%20PM.png)
+![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-11-25%20at%208.36.05%20PM.png)
+![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-11-25%20at%208.36.14%20PM.png)
+![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-11-25%20at%208.36.23%20PM.png)
 
 Home Truth Screening:
 Description.
+![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-11-25%20at%208.45.45%20PM.png)
 
 Home Truth Q&A:
-Description.
+After the home truth film screening, there was a livestreamed Q&A where many asked questions.
 
 # Design Precedents:
 _10.21.2018_
@@ -249,9 +263,9 @@ The group came together during the Design IDEO methods and started to design the
 
 ## User Flows
 This is placeholder text, about the user flow.
-![]()
-![]()
-![]()
+![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-11-25%20at%208.34.26%20PM.png)
+![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-11-25%20at%208.34.40%20PM.png)
+![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-11-25%20at%208.34.50%20PM.png)
 
 ## Wireframes
 This is placeholder text, about our wireframes.
