@@ -194,7 +194,7 @@ This is placeholder text about our scenarios.
 ### Scenario 1
 #### Victim & Advocate
 
-**The victim is seeking advocacy & using the application to report a case. **
+**The victim is seeking advocacy & using the application to report a case.**
 
 Linda, the victim of DV/SA case is unsatisfied with her treatment by the police. She enters her case number into the app. Then, she is taken to a page where she can leave a comment regarding her case and take a quick survey. The victim can then get connected to an advocate group. Here, the stakeholder is the victim.
 
@@ -254,4 +254,5 @@ COURAGE's goal is to bridge the gap between law enforcement and marginalized com
 OUR APP , aligns with this goal. This process allowed us to see that there was a missing link between the community and law enforcement. Law enforcement needed to have a platform to listen to the community and the community needed a platform to have a voice in order to communicate with Law enforcement.
 The app overall, acts as a way to keep law enforcement accountable. 
 
-[Click Here for the Prototype!](https://sketch.cloud/s/PxeWj/3OO2LLz/play)
+Click Here for the Prototype:
+[The Accountability App](https://sketch.cloud/s/PxeWj/3OO2LLz/play)
