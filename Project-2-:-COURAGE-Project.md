@@ -247,4 +247,4 @@ This is placeholder text, about our wireframes.
 # Mockups:
 _11.13.18_
 
-[Prototype](https://sketch.cloud/s/PxeWj/3OO2LLz/play)
+[Click Here for the Prototype!](https://sketch.cloud/s/PxeWj/3OO2LLz/play)
