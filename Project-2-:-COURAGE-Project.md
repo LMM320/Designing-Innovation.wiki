@@ -227,10 +227,10 @@ He reads some feedback from the public as it comes in (during the livestream), a
 ![]()
 
 ## Key Functionality
-This is placeholder text, about the Key Functionalities.
-* Key Function 1
-* Key Function 2
-* Key Function 3
+Our solution is an app to improve police accountability, using these three Key Functionalities:
+* First, the app would be used to inform the public about police statistics - using infographics.
+* Second, the app would be used as a public forum for the community to talk about their experiences with the police.
+* Third, the police would have live streams, where the public (and/or advocacy groups using accounts from the public forum) could pressure the police into changing their policies.
 
 # Design Framework:
 _Date TBD_
