@@ -276,6 +276,9 @@ Our wireframes:
 # Mockups:
 _11.13.18_
 
+Click Here for the Presentation:
+[Final Presentation](https://docs.google.com/presentation/d/e/2PACX-1vTxecbYHjU82UwutVFPbVEctQNCQqTcW6lWzy6aVoEs13j3BJT3_dW5fMJ9_cLAqQ7FeWU94wJdxsJb/pub?start=false&loop=true&delayms=3000)
+
 ### Final Thoughts:
 **WHY THIS APP IS IMPORTANT? HOW DOES IT MAKE A DIFFERENCE?**
 
