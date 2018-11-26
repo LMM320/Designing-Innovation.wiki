@@ -50,7 +50,9 @@ The Courage and policing project is working on addressing DVSA from grass roots 
 _How do we call attention to:_ 
 
 A. The need to improve the response to SA and DV?
+
 B. How do we put resources into the hands of the community to be partners in that effort? What does that partnership look like of community and stakeholders?
+
 C. How do we link people to resources?
 
 How do we talk about healthy relationships, how do we offer the resources that are needed, how do we mobilize communities, how do we mobilize men to hold other men accountable? 
