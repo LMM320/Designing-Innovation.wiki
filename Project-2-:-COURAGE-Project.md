@@ -188,7 +188,7 @@ Linda, the victim, is assaulted by her partner who is also her colleague. She bi
 
 ## Concept Map
 Our design concept came from one of our group meetings and "How Might We" 
-![](https://github.com/LMM320/Designing-Innovation/blob/master/howMightWe.pdf)
+![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-11-25%20at%208.27.15%20PM.png)
 
 # User Scenarios:
 _11.5.18_
