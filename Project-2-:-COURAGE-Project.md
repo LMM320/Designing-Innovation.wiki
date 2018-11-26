@@ -20,7 +20,7 @@ Design a system to enhance how law enforcement and the communities they police, 
 # Objective:  
 _10.8.2018_
 
-Objective Here.
+For victims of DV/SA who were treated poorly by law enforcement, Accountability App will keep law enforcement accountable to their actions. Accountability App uses police data and close interaction with the public to make sure law enforcement are making changes.
 
 # Stakeholders:
 _10.8.2018_
