@@ -203,7 +203,7 @@ The victim is then providing helpful information into the app while still remain
 
 The app utilizes this information with her permission to anonymously provide statistics for the area, the department, as well as the officer. The app then provides the victim with local advocacy organizations, including the numbers and names of advocates. 
 
-![](https://github.com/LMM320/Designing-Innovation/blob/master/Untitled-3.pdf)
+![](Designing-Innovation/Untitled-3.pdf)
  
 ### Scenario 2
 #### Member of the Community
