@@ -256,18 +256,21 @@ The group met every Thursday for a few hours in order to discuss the overall goa
 
 ## Sitemap
 The group came together during the Design IDEO methods and started to design the site map.
+
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/img_0389.jpg)
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/IMG_0390.JPG)
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/IMG_0388.JPG)
 
 ## User Flows
-This is placeholder text, about the user flow.
+Our User Flows:
+
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-11-25%20at%208.34.26%20PM.png)
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-11-25%20at%208.34.40%20PM.png)
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-11-25%20at%208.34.50%20PM.png)
 
 ## Wireframes
 Our wireframes:
+
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-11-11%20at%209.34.56%20PM.png)
 
 # Mockups:
