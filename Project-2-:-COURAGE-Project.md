@@ -48,14 +48,17 @@ The Courage and policing project is working on addressing DVSA from grass roots 
 **_Rosie asked the hard hitting questions:_**
 
 _How do we call attention to:_ 
-a. The need to improve the response to SA and DV?
-b. How do we put resources into the hands of the community to be partners in that effort? What does that partnership look like of community and stakeholders?
-c. How do we link people to resources?
+
+A. The need to improve the response to SA and DV?
+B. How do we put resources into the hands of the community to be partners in that effort? What does that partnership look like of community and stakeholders?
+C. How do we link people to resources?
 
 How do we talk about healthy relationships, how do we offer the resources that are needed, how do we mobilize communities, how do we mobilize men to hold other men accountable? 
 
 **Round Table Meeting:**
+
 The round table meeting was very beneficial to be in a room surrounded by advocates and lawyers talking about how we can all come together to make a difference. It was incredible to see the impact that all of these people contributed, COURAGE asked everyone to examine the surveys they were set to release over the next month. These are the notes below on this very topic: 
+
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-11-25%20at%208.35.57%20PM.png)
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-11-25%20at%208.36.05%20PM.png)
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/Screen%20Shot%202018-11-25%20at%208.36.14%20PM.png)
