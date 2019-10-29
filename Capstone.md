@@ -1,4 +1,5 @@
 **Capstone**
+* [Burning Questions](https://github.com/LMM320/Designing-Innovation/wiki/Capstone#burning-questions)
 * [Purpose](https://github.com/LMM320/Designing-Innovation/wiki/Capstone#purpose)
 * [Objective](https://github.com/LMM320/Designing-Innovation/wiki/Capstone#objective)
 * [Stakeholder Mapping](https://github.com/LMM320/Designing-Innovation/wiki/Capstone#stakeholders)
@@ -9,6 +10,18 @@
 * [User Scenarios](https://github.com/LMM320/Designing-Innovation/wiki/Capstone#user-scenarios)
 * [Design Framework](https://github.com/LMM320/Designing-Innovation/wiki/Capstone#design-framework)
 * [Mockups](https://github.com/LMM320/Designing-Innovation/wiki/Capstone#mockups)
+
+
+# Burning Questions:  
+_October 22, 2019_
+
+* How do we create police accountability?
+* Without the backlash of being anti-union or anti-cop?
+* How do we create a more trauma informed police force? 
+* Less of a fear based training system for officers?
+* How do we implement an accountability system that exposes bad cops and rewards the good ones?
+* How do we change laws that allow for loop holes?
+* How do we educate the community and officers on the impact of the Law Enforcement Officers' Bill of Rights and the loopholes within it?
 
 
 # Purpose:  
