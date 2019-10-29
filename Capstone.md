@@ -1,14 +1,14 @@
 **Capstone**
 * [Purpose](https://github.com/LMM320/Designing-Innovation/wiki/Capstone#purpose)
-* [Objective](https://github.com/LMM320/Designing-Innovation/wiki/#objective)
-* [Stakeholder Mapping](https://github.com/LMM320/Designing-Innovation/wiki/#stakeholders)
-* [Research](https://github.com/LMM320/Designing-Innovation/wiki/#day-of-research)
-* [Design Precedents](https://github.com/LMM320/Designing-Innovation/wiki/#design-precedents)
-* [Interviews](https://github.com/LMM320/Designing-Innovation/wiki/#interviews)
-* [Modeling](https://github.com/LMM320/Designing-Innovation/wiki/#modeling)
-* [User Scenarios](https://github.com/LMM320/Designing-Innovation/wiki/#user-scenarios)
-* [Design Framework](https://github.com/LMM320/Designing-Innovation/wiki/#design-framework)
-* [Mockups](https://github.com/LMM320/Designing-Innovation/wiki/#mockups)
+* [Objective](https://github.com/LMM320/Designing-Innovation/wiki/Capstone#objective)
+* [Stakeholder Mapping](https://github.com/LMM320/Designing-Innovation/wiki/Capstone#stakeholders)
+* [Research](https://github.com/LMM320/Designing-Innovation/wiki/Capstone#day-of-research)
+* [Design Precedents](https://github.com/LMM320/Designing-Innovation/wiki/Capstone#design-precedents)
+* [Interviews](https://github.com/LMM320/Designing-Innovation/wiki/Capstone#interviews)
+* [Modeling](https://github.com/LMM320/Designing-Innovation/wiki/Capstone#modeling)
+* [User Scenarios](https://github.com/LMM320/Designing-Innovation/wiki/Capstone#user-scenarios)
+* [Design Framework](https://github.com/LMM320/Designing-Innovation/wiki/Capstone#design-framework)
+* [Mockups](https://github.com/LMM320/Designing-Innovation/wiki/Capstone#mockups)
 
 
 # Purpose:  
