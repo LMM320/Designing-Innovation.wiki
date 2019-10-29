@@ -1,14 +1,14 @@
 **Capstone**
-* [Purpose](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#purpose)
-* [Objective](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#objective)
-* [Stakeholder Mapping](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#stakeholders)
-* [Research](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#day-of-research)
-* [Design Precedents](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#design-precedents)
-* [Interviews](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#interviews)
-* [Modeling](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-:-COURAGE-Project#modeling)
-* [User Scenarios](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#user-scenarios)
-* [Design Framework](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#design-framework)
-* [Mockups](https://github.com/LMM320/Designing-Innovation/wiki/Project-2-%3A-COURAGE-Project/_edit#mockups)
+* [Purpose](https://github.com/LMM320/Designing-Innovation/wiki/Capstone#purpose)
+* [Objective](https://github.com/LMM320/Designing-Innovation/wiki/#objective)
+* [Stakeholder Mapping](https://github.com/LMM320/Designing-Innovation/wiki/#stakeholders)
+* [Research](https://github.com/LMM320/Designing-Innovation/wiki/#day-of-research)
+* [Design Precedents](https://github.com/LMM320/Designing-Innovation/wiki/#design-precedents)
+* [Interviews](https://github.com/LMM320/Designing-Innovation/wiki/#interviews)
+* [Modeling](https://github.com/LMM320/Designing-Innovation/wiki/#modeling)
+* [User Scenarios](https://github.com/LMM320/Designing-Innovation/wiki/#user-scenarios)
+* [Design Framework](https://github.com/LMM320/Designing-Innovation/wiki/#design-framework)
+* [Mockups](https://github.com/LMM320/Designing-Innovation/wiki/#mockups)
 
 
 # Purpose:  
