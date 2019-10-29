@@ -73,6 +73,9 @@ _Date_
 * Question 2
 * Question 3 
 
+* Why does this law protect cops? 
+* Do cops understand these laws?
+
 ## Summary:
 Summary.
 
@@ -134,3 +137,4 @@ This is placeholder text, about our wireframes.
 _Date_
 
 Insert Mockup Images here.
+
