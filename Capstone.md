@@ -24,6 +24,8 @@ Objective Here.
 
 # Stakeholders:
 _October 29, 2019_
+
+
 Researched stakeholders: 
 
 * law enforcement
