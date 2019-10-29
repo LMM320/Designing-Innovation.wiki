@@ -1,7 +1,7 @@
 **Capstone**
-* [Burning Questions](https://github.com/LMM320/Designing-Innovation/wiki/Capstone#burning-questions)
 * [Purpose](https://github.com/LMM320/Designing-Innovation/wiki/Capstone#purpose)
 * [Objective](https://github.com/LMM320/Designing-Innovation/wiki/Capstone#objective)
+* [Burning Questions](https://github.com/LMM320/Designing-Innovation/wiki/Capstone#burning-questions)
 * [Stakeholder Mapping](https://github.com/LMM320/Designing-Innovation/wiki/Capstone#stakeholders)
 * [Research](https://github.com/LMM320/Designing-Innovation/wiki/Capstone#day-of-research)
 * [Design Precedents](https://github.com/LMM320/Designing-Innovation/wiki/Capstone#design-precedents)
@@ -10,6 +10,18 @@
 * [User Scenarios](https://github.com/LMM320/Designing-Innovation/wiki/Capstone#user-scenarios)
 * [Design Framework](https://github.com/LMM320/Designing-Innovation/wiki/Capstone#design-framework)
 * [Mockups](https://github.com/LMM320/Designing-Innovation/wiki/Capstone#mockups)
+
+
+# Purpose:  
+_Date_
+
+Purpose Here.
+
+
+# Objective:  
+_Date_
+
+Objective Here.
 
 
 # Burning Questions:  
@@ -23,17 +35,6 @@ _October 22, 2019_
 * How do we change laws that allow for loop holes?
 * How do we educate the community and officers on the impact of the Law Enforcement Officers' Bill of Rights and the loopholes within it?
 
-
-# Purpose:  
-_Date_
-
-Purpose Here.
-
-
-# Objective:  
-_Date_
-
-Objective Here.
 
 # Stakeholders:
 _October 29, 2019_
