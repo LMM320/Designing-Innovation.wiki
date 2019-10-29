@@ -24,10 +24,16 @@ Objective Here.
 
 # Stakeholders:
 _Date_
-Researched potential stakeholders: 
-* ...
-* ...
-* ...
+Researched stakeholders: 
+
+* law enforcement
+* survivors
+* medical professionals
+* law makers
+* judges
+* activists
+* marginalized communities
+and many others...
 
 Stakeholder map:
 ![]()
