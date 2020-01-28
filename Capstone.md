@@ -60,7 +60,7 @@ Stakeholder map:
 ![]()
 
 # Research:
-_Date_
+_January 14, 2020_
 
 * 1 in 5 female-identifying and 1 in 14 male-identifying students across the US will be sexually assaulted during their time in college - rates are higher for students of color, LGBTQIAA students, low-income students, and students with disabilities.
 * Of those, less than 10% of sexual assaults are formally reported. About 40% of rape victims suffer from severe emotional distress (requiring mental health treatment)
