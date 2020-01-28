@@ -67,6 +67,11 @@ _Date_
 * 34.1% of students who have experienced sexual assault drop out, higher than the overall dropout rate.
 * Women between the ages of 18-24 are at risk of sexual assault at a rate three times higher than other women.
 
+**Kitty Genovese**
+In 1964, Kitty, a 28-year-old, was stabbed outside the apartment building where she lived in Queens, NYC. New York Times reported that 38 people at or around the building saw what happened and did not do anything. She was stabbed twice, the man ran off. When the man realized no one was coming, he went back, stabbed her many more times and raped her.
+ 
+[More Information...](https://www.itsonus.org/wp-content/uploads/2019/08/FINAL-Bystander-Education-101-Presentation-Website.pdf)
+
 # Design Precedents:
 _Date_
 
