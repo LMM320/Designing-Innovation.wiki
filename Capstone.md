@@ -44,7 +44,6 @@ _October 23, 2019_
 Researched stakeholders: 
 
 * Collegiate Level Students:
-<br>
 _Especially students of color, LGBTQIAA students, low-income students, and students with disabilities._
 * Campus Faculty & Staff
 * Campus Organizations
