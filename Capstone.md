@@ -25,16 +25,17 @@ Objective Here.
 
 
 # Burning Questions:  
-_October 22, 2019_
+_January 28, 2020_
 
-* How do we create police accountability?
-* Without the backlash of being anti-union or anti-cop?
-* How do we create a more trauma informed police force? 
-* Less of a fear based training system for officers?
-* How do we implement an accountability system that exposes bad cops and rewards the good ones?
-* How do we change laws that allow for loop holes?
-* How do we educate the community and officers on the impact of the Law Enforcement Officers' Bill of Rights and the loopholes within it?
+* Why consent?
+* Why this project?
+* Why collegiate level?
+* Why social impact games?
+* Why is this important to me? Why me?
 
+Consent has been something that has been taboo to talk about and it disproportionately affects women. I'm a woman. Women between the ages of 18-24 are at risk of sexual assault at a rate three times higher rate than other women. I'm 23. 
+
+Social impact games cause people to reevaluate their more subconscious level beliefs and dispositions on the world and I want to challenge those, especially on taboo topics such as consent. Games give the opportunity to challenge those ideals, in a safe space. 
 
 # Stakeholders:
 _October 23, 2019_
@@ -42,13 +43,17 @@ _October 23, 2019_
 
 Researched stakeholders: 
 
-* law enforcement
-* survivors
-* medical professionals
-* law makers
-* judges
-* activists
-* marginalized communities
+* Collegiate Level Students:
+Especially students of color, LGBTQIAA students, low-income students, and students with disabilities.
+* Campus Faculty & Staff
+* Campus Organizations
+* Activists
+* Survivors
+* Bystanders
+* Law Enforcement
+* Medical Professionals
+* Law Makers
+* Judges
 and many others...
 
 Stakeholder map:
@@ -57,7 +62,10 @@ Stakeholder map:
 # Research:
 _Date_
 
-Description.
+* 1 in 5 female-identifying and 1 in 14 male-identifying students across the US will be sexually assaulted during their time in college - rates are higher for students of color, LGBTQIAA students, low-income students, and students with disabilities.
+* Of those, less than 10% of sexual assaults are formally reported. About 40% of rape victims suffer from severe emotional distress (requiring mental health treatment)
+* 34.1% of students who have experienced sexual assault drop out, higher than the overall dropout rate.
+* Women between the ages of 18-24 are at risk of sexual assault at a rate three times higher than other women.
 
 # Design Precedents:
 _Date_
