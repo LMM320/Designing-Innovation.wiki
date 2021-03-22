@@ -40,8 +40,7 @@ Researched potential stakeholders:
 * Chefs
 * Food Lovers
 * Food Bloggers
-* Instagram Users
-* 
+* Instagram Users 
 
 Stakeholder map:
 ![]()
