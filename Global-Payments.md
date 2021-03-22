@@ -57,6 +57,11 @@ _Date_
 
 When this project was presented to me, my immediate personal reflection of the user needs began with my own personal anecdote of my time at the Markthalle Neun, in the Kreuzberg district of Berlin, Germany. The Markthalle Neun is exactly that of a fast-paced food market with vendors around every corner, Europe in general being very cash forward. I can place myself into the user's experience and pull from my own needs of being a young American in a fast-paced food market with very little knowledge of the language and how useful an app like this would be. My research must include more than my own experiences but this lead me to research further into applications that are intended for this purpose and how few markets there are like this in the U.S.
 
+On a macro scale, I began to think of design precedents such as:
+* Yelp
+* Open Table
+* Any mall food court in America with a stagnant map that says "you are here" around various corners. 
+
 Markthalle Neun
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/DSC03140.jpg) 
 
