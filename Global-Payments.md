@@ -62,37 +62,22 @@ _Date_
 # Interviews:
 _Date_
 
-## Questions:
-_Date_
-
 ### Interviewee 1: Amanda
 * Question 1
 * Question 2
 * Question 3 
-
-## Summary:
-Summary.
-
-## Questions:
-_Date_
 
 ### Interviewee 2: Chef
 * Question 1
 * Question 2
 * Question 3 
 
-## Summary:
-Summary.
-
-## Questions:
-_Date_
-
 ### Interviewee 3: Young Food Lover
 * Question 1
 * Question 2
 * Question 3 
 
-## Summary:
+## Overall Interview Summary:
 Summary.
 
 # Modeling:
