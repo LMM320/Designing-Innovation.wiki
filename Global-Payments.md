@@ -63,12 +63,17 @@ _Date_
 * Yelp
 
 * Open Table
+
+## *Rose:*
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/IMG_2066.PNG)
-![](https://github.com/LMM320/Designing-Innovation/blob/master/IMG_2067.PNG)
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/IMG_2068.PNG)
+<br>
 Open table has a very nice Ui/UX experience when in map view, the distinctions between where the restaurant is located and which restaurant you're looking at is very distinct and elegant-looking. It utilizes the animation of emphasizing the location icon when switching between restaurants in order to visually organize and build real mental connections for where restaurants are and what they serve. 
-
-
+<br>
+## *Bud:*
+![](https://github.com/LMM320/Designing-Innovation/blob/master/IMG_2067.PNG)
+<br>
+Open Table utilizes the filter feature very nicely, this feature would be helpful to the users within the Food Heaven app. Allowing the user the freedom to filter through cuisines will allow for users to pair down options and quickly navigate through the high traffic areas to their intended locations, putting the user closer to their preferences quicker. 
 
 # Interviews:
 
