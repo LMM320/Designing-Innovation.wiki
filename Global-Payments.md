@@ -58,11 +58,9 @@ _Date_
 Description.
 
 # Design Precedents:
-_Date_
+_3/20/21_
 
-* Yelp
-
-* Open Table
+## Open Table
 
 ### *Rose:*
 
@@ -81,6 +79,49 @@ See image below:
 
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/IMG_2067.PNG)
 
+
+### *Bud:*
+
+Open Table utilizes the filter feature very nicely, this feature would be helpful to the users within the Food Heaven app. Allowing the user the freedom to filter through cuisines will allow for users to pair down options and quickly navigate through the high traffic areas to their intended locations, putting the user closer to their preferences quicker. 
+
+See image below:
+
+![](https://github.com/LMM320/Designing-Innovation/blob/master/IMG_2067.PNG)
+
+### *Thorn:*
+
+Open Table has more features that are unnecessary to the users that we are designing for in this current project. 
+
+See image below:
+
+![](https://github.com/LMM320/Designing-Innovation/blob/master/IMG_2067.PNG)
+
+
+## Yelp
+
+### *Rose:*
+
+Yelp description here. 
+
+see images below:
+
+![]()
+
+### *Bud:*
+
+Yelp description here. 
+
+See image below:
+
+![]()
+
+### *Thorn:*
+
+Yelp description here. 
+
+See image below:
+
+![]()
 
 # Interviews:
 
