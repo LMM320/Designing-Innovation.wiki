@@ -37,8 +37,14 @@ To create a mobile experience for the new and upcoming, fast-paced, cash only fo
 # Stakeholders:
 _3/19/20_
 Researched potential stakeholders: 
+* General Public
+* Amanda (owner)
 * Chefs
-* Food Lovers
+* Vendors
+* Employees
+* Stockholders 
+* Customers
+* Social Media Influencers
 * Food Bloggers
 * Instagram Users 
 
