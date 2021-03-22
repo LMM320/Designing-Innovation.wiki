@@ -95,33 +95,6 @@ See image below:
 
 ![](https://github.com/LMM320/Designing-Innovation/blob/master/IMG_2067.PNG)
 
-
-## Yelp
-
-### *Rose:*
-
-Yelp description here. 
-
-see images below:
-
-![]()
-
-### *Bud:*
-
-Yelp description here. 
-
-See image below:
-
-![]()
-
-### *Thorn:*
-
-Yelp description here. 
-
-See image below:
-
-![]()
-
 # Interviews:
 
 ### Interviewee 1: Amanda
