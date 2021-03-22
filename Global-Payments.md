@@ -15,7 +15,7 @@
 
 
 # Purpose:  
-_Date_
+_3/19/20_
 
 *Foodie Heaven* 
 
@@ -23,7 +23,7 @@ Foodie Heaven is a new food hall located in the up and coming Legacy area. Many 
 
 
 # Objective:  
-_Date_
+_3/19/20_
 
 To create a mobile experience for the new and upcoming, fast-paced, cash only food hall. 
 * Identify where customers can locate kiosks in high traffic areas for their cash-only transactions.
@@ -35,11 +35,13 @@ To create a mobile experience for the new and upcoming, fast-paced, cash only fo
 
 
 # Stakeholders:
-_Date_
+_3/19/20_
 Researched potential stakeholders: 
-* ...
-* ...
-* ...
+* Chefs
+* Food Lovers
+* Food Bloggers
+* Instagram Users
+* 
 
 Stakeholder map:
 ![]()
@@ -58,7 +60,7 @@ _Date_
 ## Questions:
 _Date_
 
-### Interviewee 1:
+### Interviewee 1: Amanda
 * Question 1
 * Question 2
 * Question 3 
@@ -69,7 +71,7 @@ Summary.
 ## Questions:
 _Date_
 
-### Interviewee 2:
+### Interviewee 2: Chef
 * Question 1
 * Question 2
 * Question 3 
@@ -77,6 +79,16 @@ _Date_
 ## Summary:
 Summary.
 
+## Questions:
+_Date_
+
+### Interviewee 3: Young Food Lover
+* Question 1
+* Question 2
+* Question 3 
+
+## Summary:
+Summary.
 
 # Modeling:
 _Date_
