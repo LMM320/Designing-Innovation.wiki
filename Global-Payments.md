@@ -60,7 +60,6 @@ Description.
 _Date_
 
 # Interviews:
-_Date_
 
 ### Interviewee 1: Amanda
 * Question 1
