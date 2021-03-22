@@ -41,6 +41,7 @@ Researched potential stakeholders:
 * Amanda (owner)
 * Chefs
 * Vendors
+* Sponsers
 * Employees
 * Stockholders 
 * Customers
@@ -58,6 +59,13 @@ Description.
 
 # Design Precedents:
 _Date_
+
+* Yelp
+
+* Open Table
+Open table has a very nice Ui/UX experience when in map view, the distinctions between where the restaurant is located and which restaurant you're looking at is very distinct and elegant-looking. It utilizes the animation of emphasizing the location icon when switching between restaurants in order to visually organize and build real mental connections for where restaurants are and what they serve. 
+
+
 
 # Interviews:
 
@@ -104,15 +112,14 @@ This is placeholder text for a scenario.
 This is placeholder text for a scenario. 
 
 ## Key Functionality
-This is placeholder text, about the Key Functionalities.
+From the context of the description and the minor research conducted on this assignment, this would be my recommendations for the Key Functionalities of the Food Hall application:
 * Key Function 1
 * Key Function 2
-* Key Function 3
+* Reporting requirements
 
 # Design Framework:
-_Date_
 
-This is placeholder text for our Design Framework Description. 
+This is the overall Design Framework for the Food Hall Application. 
 
 ## Sitemap
 This is placeholder text, about the sitemap.
@@ -122,6 +129,5 @@ This is placeholder text, about the user flow.
 This is placeholder text, about our wireframes.
 
 # Mockups:
-_Date_
 
 Insert Mockup Images here.
