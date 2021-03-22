@@ -17,13 +17,22 @@
 # Purpose:  
 _Date_
 
-Purpose Here.
+*Foodie Heaven* 
+
+Foodie Heaven is a new food hall located in the up and coming Legacy area. Many famous name chefs have chosen to open a stall in Foodie Heaven, attracted by the promise of high traffic due nightly entertainment and cash-only transactions (supported by ready access to cash kiosks throughout the food hall). The owner, Amanda, recognizes that in order to keep up with customer expectations, she needs to provide a mobile experience for the food hall. She wants people to be able to browse the food hall offerings, locate attractions and necessities quickly, and interact with the kiosks using their cell phones to get cash. She also thinks it would be great to be able to share your food pictures on Instagram through the app and tag your friends.
 
 
 # Objective:  
 _Date_
 
-Objective Here.
+To create a mobile experience for the new and upcoming, fast-paced, cash only food hall. 
+* Identify where customers can locate kiosks in high traffic areas for their cash-only transactions.
+* Offer a browsing experience of all food hall offerings.
+* Locate attractions and necessities.
+* Allow for quick interactions with kiosks using their cell phones to get cash.
+* Share your food pictures on Instagram through the app and tag friends.
+* Solve for how to measure the success of your solution.
+
 
 # Stakeholders:
 _Date_
